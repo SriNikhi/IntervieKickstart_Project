@@ -1,0 +1,1 @@
+Verified: 'New' is selected in the Lead Status picklist.

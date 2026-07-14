@@ -1,0 +1,19 @@
+Validated: Lead Events | Text: Lead Events
+Validated: Deal | Text: Deal
+Validated: Ticket | Text: Ticket
+Validated: Legacy Contact Events | Text (via fallback): Legacy Contact Events Webinars
+Validated: Legacy Contact Lead Ads | Text (via fallback): Legacy Contact Lead Ads Analytics
+Validated: Legacy Contact Marketing | Text (via fallback): Legacy Contact Marketing Activitys
+Validated: Legacy Contact Sales | Text (via fallback): Legacy Contact Sales Qualifications
+Error: Legacy Contact Curriculum Schedulings
+Error: Legacy Contact Communication Analytics
+Error: Contacts Extendeds
+Error: Legacy Contact Lifecycle Details
+Error: Legacy Contact Learning Mentorships
+Error: Legacy Contact Communication Engagements
+Error: Legacy Contact Lead Intelligences
+Error: Legacy Contact Informations
+Error: Legacy Contact Admission Qualifications
+Error: Legacy Lead Events
+Error: Lead History
+Error: Notes

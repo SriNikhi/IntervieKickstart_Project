@@ -1,0 +1,525 @@
+# Page snapshot
+
+```yaml
+- generic [active]:
+  - generic:
+    - generic [ref=e2]:
+      - generic [ref=e3]:
+        - link [ref=e4] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - text: Skip to Navigation
+        - link [ref=e5] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - text: Skip to Main Content
+        - generic [ref=e8]:
+          - img [ref=e12]
+          - generic [ref=e15]: Salesforce enforces new security requirements in June 2026.
+          - link [ref=e16] [cursor=pointer]:
+            - /url: https://help.salesforce.com/s/articleView?id=005317465&type=1
+            - text: See What's Changing
+          - link [ref=e17] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - generic [ref=e19]:
+              - img [ref=e21]
+              - generic [ref=e24]: Close
+        - generic [ref=e28]:
+          - generic [ref=e32]:
+            - button [ref=e36] [cursor=pointer]:
+              - img [ref=e40]
+              - generic [ref=e43]: Menu
+            - generic [ref=e48]:
+              - img [ref=e52]
+              - generic [ref=e56]: Sandbox (QASandbox)
+          - button [ref=e65] [cursor=pointer]:
+            - img [ref=e67]
+            - generic [ref=e70]: Show menu
+        - generic [ref=e71]:
+          - button [ref=e77]:
+            - img [ref=e79]
+            - text: Search...
+          - navigation [ref=e82]:
+            - list [ref=e84]:
+              - listitem [ref=e85]:
+                - group [ref=e86]:
+                  - button [ref=e88] [cursor=pointer]:
+                    - img [ref=e93]
+                  - button [ref=e97] [cursor=pointer]:
+                    - img [ref=e102]
+              - listitem [ref=e105]:
+                - button [ref=e111] [cursor=pointer]:
+                  - img [ref=e116]
+              - listitem [ref=e119]:
+                - button [ref=e121] [cursor=pointer]:
+                  - img [ref=e126]
+              - listitem [ref=e129]:
+                - button [ref=e132] [cursor=pointer]:
+                  - img [ref=e137]
+              - listitem [ref=e140]:
+                - button [ref=e146] [cursor=pointer]:
+                  - img [ref=e151]
+              - listitem [ref=e154]:
+                - button [ref=e157] [cursor=pointer]:
+                  - img [ref=e163]
+              - listitem [ref=e167]:
+                - button [ref=e170] [cursor=pointer]
+      - generic [ref=e175]:
+        - generic [ref=e178]:
+          - generic [ref=e180]:
+            - navigation [ref=e181]:
+              - button [ref=e183] [cursor=pointer]:
+                - generic [ref=e194]: App Launcher
+            - heading [level=1] [ref=e195]:
+              - generic [ref=e196]: Sales
+          - navigation [ref=e199]:
+            - list [ref=e200]:
+              - listitem [ref=e201]:
+                - link [ref=e202] [cursor=pointer]:
+                  - /url: /lightning/page/home
+                  - generic [ref=e203]: Home
+              - listitem [ref=e204]:
+                - link [ref=e205] [cursor=pointer]:
+                  - /url: /lightning/o/Lead/home
+                  - generic [ref=e206]: Leads
+                - button [ref=e210] [cursor=pointer]:
+                  - img [ref=e214]
+                  - generic [ref=e217]: Leads List
+              - listitem [ref=e218]:
+                - link [ref=e219] [cursor=pointer]:
+                  - /url: /lightning/o/Case/home
+                  - generic [ref=e220]: Tickets
+                - button [ref=e224] [cursor=pointer]:
+                  - img [ref=e228]
+                  - generic [ref=e231]: Tickets List
+              - listitem [ref=e232]:
+                - link [ref=e233] [cursor=pointer]:
+                  - /url: /lightning/o/Opportunity/home
+                  - generic [ref=e234]: Deals
+                - button [ref=e238] [cursor=pointer]:
+                  - img [ref=e242]
+                  - generic [ref=e245]: Deals List
+              - listitem [ref=e246]:
+                - link [ref=e247] [cursor=pointer]:
+                  - /url: /lightning/o/Account/home
+                  - generic [ref=e248]: Accounts
+                - button [ref=e252] [cursor=pointer]:
+                  - img [ref=e256]
+                  - generic [ref=e259]: Accounts List
+              - listitem [ref=e260]:
+                - link [ref=e261] [cursor=pointer]:
+                  - /url: /lightning/o/Contact/home
+                  - generic [ref=e262]: Contacts
+                - button [ref=e266] [cursor=pointer]:
+                  - img [ref=e270]
+                  - generic [ref=e273]: Contacts List
+              - listitem [ref=e274]:
+                - link [ref=e275] [cursor=pointer]:
+                  - /url: /lightning/o/Event/home
+                  - generic [ref=e276]: Calendar
+                - button [ref=e280] [cursor=pointer]:
+                  - img [ref=e284]
+                  - generic [ref=e287]: Calendar List
+              - listitem [ref=e288]:
+                - link [ref=e289] [cursor=pointer]:
+                  - /url: /lightning/page/forecasting
+                  - generic [ref=e290]: Forecasts
+              - listitem [ref=e291]:
+                - link [ref=e292] [cursor=pointer]:
+                  - /url: /lightning/o/Dashboard/home
+                  - generic [ref=e293]: Dashboards
+                - button [ref=e297] [cursor=pointer]:
+                  - img [ref=e301]
+                  - generic [ref=e304]: Dashboards List
+              - listitem [ref=e305]:
+                - link [ref=e306] [cursor=pointer]:
+                  - /url: /lightning/o/Report/home
+                  - generic [ref=e307]: Reports
+                - button [ref=e311] [cursor=pointer]:
+                  - img [ref=e315]
+                  - generic [ref=e318]: Reports List
+              - listitem [ref=e319]:
+                - button [ref=e321] [cursor=pointer]:
+                  - generic [ref=e322]: More
+                  - img [ref=e326]
+                  - generic [ref=e329]: Show more navigation items
+              - listitem [ref=e330]:
+                - button [ref=e332] [cursor=pointer]:
+                  - img [ref=e334]
+                  - generic [ref=e337]: Edit nav items
+        - main [ref=e339]:
+          - article [ref=e346]:
+            - generic [ref=e348]:
+              - generic [ref=e350]:
+                - generic [ref=e351]:
+                  - generic [ref=e353]:
+                    - img [ref=e357]
+                    - generic [ref=e358]:
+                      - navigation [ref=e360]:
+                        - list [ref=e361]:
+                          - listitem [ref=e362]:
+                            - link [ref=e363] [cursor=pointer]:
+                              - /url: /lightning/o/Lead/home
+                              - text: Leads
+                          - listitem [ref=e364]:
+                            - text: ">"
+                            - link [ref=e365] [cursor=pointer]:
+                              - /url: /lightning/r/00QBg00000KYAxVMAX/view
+                              - text: nikhi *****
+                      - heading [level=1] [ref=e367]: Lead Events
+                  - generic [ref=e370]:
+                    - button [ref=e376] [cursor=pointer]: New
+                    - button [ref=e382] [cursor=pointer]: Change Owner
+                - generic [ref=e383]:
+                  - paragraph [ref=e385]:
+                    - generic [ref=e387]:
+                      - status [ref=e388]: 1 item •
+                      - text: Updated a few seconds ago
+                  - generic [ref=e389]:
+                    - button [ref=e393] [cursor=pointer]:
+                      - img [ref=e395]
+                      - img [ref=e399]
+                      - generic [ref=e402]: List View Controls
+                    - generic [ref=e404]:
+                      - button [ref=e407] [cursor=pointer]:
+                        - img [ref=e409]
+                        - generic [ref=e412]: Refresh
+                      - button [ref=e415] [cursor=pointer]:
+                        - img [ref=e417]
+                        - generic [ref=e420]: Column sort
+                      - group [ref=e421]:
+                        - button [ref=e426] [cursor=pointer]:
+                          - img [ref=e428]
+                          - generic [ref=e431]: Show quick filters
+              - generic [ref=e438]:
+                - generic [ref=e439]: Navigation Mode
+                - grid [ref=e443]:
+                  - generic [ref=e447]:
+                    - generic [ref=e448]: Choose a Row
+                    - generic [ref=e450]:
+                      - checkbox [ref=e451]
+                      - generic [ref=e454]: Select 1 item
+                  - generic [ref=e456]:
+                    - button [ref=e457] [cursor=pointer]:
+                      - generic [ref=e458]: "Sort by:"
+                      - generic [ref=e459]: Lead Event Name
+                    - generic [ref=e460]: "Sorted: None"
+                    - button [ref=e462] [cursor=pointer]:
+                      - img [ref=e464]
+                      - generic [ref=e467]: Show Lead Event Name column actions
+                    - slider [ref=e468]: "416"
+                  - generic [ref=e472]:
+                    - button [ref=e473] [cursor=pointer]:
+                      - generic [ref=e474]: "Sort by:"
+                      - generic [ref=e475]: Event Type
+                    - generic [ref=e476]: "Sorted: None"
+                    - button [ref=e478] [cursor=pointer]:
+                      - img [ref=e480]
+                      - generic [ref=e483]: Show Event Type column actions
+                    - slider [ref=e484]: "173"
+                  - generic [ref=e488]:
+                    - button [ref=e489] [cursor=pointer]:
+                      - generic [ref=e490]: "Sort by:"
+                      - generic [ref=e491]: Event Date
+                    - generic [ref=e492]: "Sorted: None"
+                    - button [ref=e494] [cursor=pointer]:
+                      - img [ref=e496]
+                      - generic [ref=e499]: Show Event Date column actions
+                    - slider [ref=e500]: "173"
+                  - generic [ref=e504]:
+                    - button [ref=e505] [cursor=pointer]:
+                      - generic [ref=e506]: "Sort by:"
+                      - generic [ref=e507]: Event Attended Date
+                    - generic [ref=e508]: "Sorted: None"
+                    - button [ref=e510] [cursor=pointer]:
+                      - img [ref=e512]
+                      - generic [ref=e515]: Show Event Attended Date column actions
+                    - slider [ref=e516]: "173"
+                  - generic [ref=e520]:
+                    - button [ref=e521] [cursor=pointer]:
+                      - generic [ref=e522]: "Sort by:"
+                      - generic [ref=e523]: UTM_Campaign
+                    - generic [ref=e524]: "Sorted: None"
+                    - button [ref=e526] [cursor=pointer]:
+                      - img [ref=e528]
+                      - generic [ref=e531]: Show UTM_Campaign column actions
+                    - slider [ref=e532]: "173"
+                  - rowgroup [ref=e538]:
+                    - row [ref=e539]:
+                      - gridcell [ref=e540]
+                      - gridcell [ref=e545]:
+                        - generic [ref=e547]:
+                          - checkbox [ref=e548]
+                          - generic [ref=e551]: Select Item 1
+                      - rowheader [ref=e552]:
+                        - generic [ref=e561]:
+                          - link [ref=e562] [cursor=pointer]:
+                            - /url: /lightning/r/a0DBg000008Ez8fMAC/view
+                            - generic [ref=e566]: Event1
+                          - button [ref=e568] [cursor=pointer]:
+                            - img [ref=e570]
+                            - generic [ref=e573]: Preview
+                      - gridcell [ref=e574]
+                      - gridcell [ref=e575]
+                      - gridcell [ref=e576]
+                      - gridcell [ref=e577]
+                      - gridcell [ref=e578]:
+                        - button [ref=e585] [cursor=pointer]:
+                          - img [ref=e587]
+                          - generic [ref=e590]: Show Actions
+      - list [ref=e593]:
+        - listitem [ref=e594]:
+          - button [ref=e597] [cursor=pointer]:
+            - img [ref=e601]
+            - generic [ref=e605]: Omni-Channel
+        - listitem [ref=e606]:
+          - button [ref=e609] [cursor=pointer]:
+            - img [ref=e613]
+            - generic [ref=e616]: To Do List
+    - dialog "New Lead Event" [ref=e619]:
+      - generic [ref=e620]:
+        - button "Cancel and close" [ref=e621] [cursor=pointer]:
+          - img [ref=e623]
+          - generic [ref=e626]: Cancel and close
+        - generic [ref=e627]:
+          - generic [ref=e634]:
+            - heading "New Lead Event" [level=2] [ref=e636]
+            - generic [ref=e638]:
+              - generic [ref=e639]: "* = Required Information"
+              - generic [ref=e645]:
+                - generic [ref=e651]:
+                  - heading "Information" [level=3] [ref=e652]:
+                    - generic "Information" [ref=e653]
+                  - list [ref=e656]:
+                    - generic [ref=e657]:
+                      - generic [ref=e660]:
+                        - listitem [ref=e663]:
+                          - generic [ref=e669]:
+                            - generic [ref=e670]:
+                              - generic [ref=e671]: "*Lead Event Name"
+                              - generic [ref=e672]:
+                                - img [ref=e673]
+                                - textbox "Lead Event Name" [ref=e676]
+                            - generic [ref=e677]:
+                              - generic [ref=e678]: Lead Event Name
+                              - text: Complete this field.
+                        - listitem [ref=e681]:
+                          - group "Event Sign-up Date" [ref=e689]:
+                            - generic [ref=e690]: Event Sign-up Date
+                            - generic [ref=e693]:
+                              - generic [ref=e694]:
+                                - group [ref=e695]:
+                                  - generic [ref=e696]: Date
+                                  - generic [ref=e697]:
+                                    - textbox "Date" [ref=e698]
+                                    - button "Select a date for Date" [ref=e700] [cursor=pointer]:
+                                      - img [ref=e702]
+                                      - generic [ref=e705]: Select a date for Date
+                                - generic [ref=e706]: "Format: 31/12/2024"
+                              - generic [ref=e707]:
+                                - generic [ref=e708]: Time
+                                - generic [ref=e712]:
+                                  - combobox "Time" [ref=e715]
+                                  - img [ref=e719]
+                        - listitem [ref=e724]:
+                          - generic [ref=e731]:
+                            - generic [ref=e732]: Event Type
+                            - textbox "Event Type" [ref=e734]
+                        - listitem [ref=e737]:
+                          - group "Event Date" [ref=e745]:
+                            - generic [ref=e746]: Event Date
+                            - generic [ref=e749]:
+                              - generic [ref=e750]:
+                                - group [ref=e751]:
+                                  - generic [ref=e752]: Date
+                                  - generic [ref=e753]:
+                                    - textbox "Date" [ref=e754]
+                                    - button "Select a date for Date" [ref=e756] [cursor=pointer]:
+                                      - img [ref=e758]
+                                      - generic [ref=e761]: Select a date for Date
+                                - generic [ref=e762]: "Format: 31/12/2024"
+                              - generic [ref=e763]:
+                                - generic [ref=e764]: Time
+                                - generic [ref=e768]:
+                                  - combobox "Time" [ref=e771]
+                                  - img [ref=e775]
+                        - listitem [ref=e780]:
+                          - group "Event Attended Date" [ref=e788]:
+                            - generic [ref=e789]: Event Attended Date
+                            - generic [ref=e792]:
+                              - generic [ref=e793]:
+                                - group [ref=e794]:
+                                  - generic [ref=e795]: Date
+                                  - generic [ref=e796]:
+                                    - textbox "Date" [ref=e797]
+                                    - button "Select a date for Date" [ref=e799] [cursor=pointer]:
+                                      - img [ref=e801]
+                                      - generic [ref=e804]: Select a date for Date
+                                - generic [ref=e805]: "Format: 31/12/2024"
+                              - generic [ref=e806]:
+                                - generic [ref=e807]: Time
+                                - generic [ref=e811]:
+                                  - combobox "Time" [ref=e814]
+                                  - img [ref=e818]
+                        - listitem [ref=e823]:
+                          - generic [ref=e830]:
+                            - generic [ref=e831]: Event Registration ID
+                            - textbox "Event Registration ID" [ref=e833]
+                        - listitem [ref=e836]:
+                          - generic [ref=e843]:
+                            - generic [ref=e844]: Uplevel Webinar Join URL
+                            - textbox "Uplevel Webinar Join URL" [ref=e846]
+                        - listitem [ref=e849]:
+                          - generic [ref=e856]:
+                            - generic [ref=e857]: Sales Webinar Join URL
+                            - textbox "Sales Webinar Join URL" [ref=e859]
+                        - listitem [ref=e862]:
+                          - generic [ref=e869]:
+                            - generic [ref=e870]: LM Analysis URL
+                            - textbox "LM Analysis URL" [ref=e872]
+                        - listitem [ref=e875]:
+                          - generic [ref=e882]:
+                            - generic [ref=e883]: LM Analysis Job Role
+                            - textbox "LM Analysis Job Role" [ref=e885]
+                        - listitem [ref=e888]:
+                          - generic [ref=e895]:
+                            - generic [ref=e896]: UTM_Source
+                            - textbox "UTM_Source" [ref=e898]
+                        - listitem [ref=e901]:
+                          - generic [ref=e908]:
+                            - generic [ref=e909]: UTM_Campaign
+                            - textbox "UTM_Campaign" [ref=e911]
+                        - listitem [ref=e914]:
+                          - generic [ref=e921]:
+                            - generic [ref=e922]: UTM_Content
+                            - textbox "UTM_Content" [ref=e924]
+                        - listitem [ref=e927]:
+                          - generic [ref=e934]:
+                            - generic [ref=e935]: Lead
+                            - generic [ref=e940]:
+                              - combobox "Lead" [ref=e943]
+                              - img [ref=e947]
+                            - status
+                        - listitem [ref=e952]:
+                          - generic [ref=e959]:
+                            - generic [ref=e960]: Facebook Clickid
+                            - textbox "Facebook Clickid" [ref=e962]
+                        - listitem [ref=e965]:
+                          - generic [ref=e972]:
+                            - generic [ref=e973]: Linkedin ClickId
+                            - textbox "Linkedin ClickId" [ref=e975]
+                        - listitem [ref=e978]:
+                          - generic [ref=e985]:
+                            - generic [ref=e986]: irclickid
+                            - textbox "irclickid" [ref=e988]
+                        - listitem [ref=e991]:
+                          - generic [ref=e998]:
+                            - generic [ref=e999]: Microsoft Click ad
+                            - textbox "Microsoft Click ad" [ref=e1001]
+                      - generic [ref=e1004]:
+                        - listitem [ref=e1007]:
+                          - generic [ref=e1009]:
+                            - generic [ref=e1010]: Owner
+                            - generic [ref=e1022]: Dattu A
+                        - listitem [ref=e1025]:
+                          - generic [ref=e1033]:
+                            - generic [ref=e1034]: Event Category
+                            - generic [ref=e1038]:
+                              - combobox "Event Category" [ref=e1039] [cursor=pointer]:
+                                - generic [ref=e1040]: "--None--"
+                              - img [ref=e1044]
+                            - status
+                        - listitem [ref=e1049]:
+                          - generic [ref=e1056]:
+                            - generic [ref=e1057]: Event Day
+                            - textbox "Event Day" [ref=e1059]
+                        - listitem [ref=e1062]:
+                          - generic [ref=e1068]:
+                            - generic [ref=e1069]: Event duration in minutes
+                            - spinbutton "Event duration in minutes" [ref=e1071]
+                        - listitem [ref=e1074]:
+                          - generic [ref=e1082]:
+                            - generic [ref=e1083]: Event Attended
+                            - generic [ref=e1087]:
+                              - combobox "Event Attended" [ref=e1088] [cursor=pointer]:
+                                - generic [ref=e1089]: "--None--"
+                              - img [ref=e1093]
+                            - status
+                        - listitem [ref=e1098]:
+                          - generic [ref=e1104]:
+                            - generic [ref=e1105]: Event Watched Duration
+                            - spinbutton "Event Watched Duration" [ref=e1107]
+                        - listitem [ref=e1110]:
+                          - group "Event url opened at" [ref=e1118]:
+                            - generic [ref=e1119]: Event url opened at
+                            - generic [ref=e1122]:
+                              - generic [ref=e1123]:
+                                - group [ref=e1124]:
+                                  - generic [ref=e1125]: Date
+                                  - generic [ref=e1126]:
+                                    - textbox "Date" [ref=e1127]
+                                    - button "Select a date for Date" [ref=e1129] [cursor=pointer]:
+                                      - img [ref=e1131]
+                                      - generic [ref=e1134]: Select a date for Date
+                                - generic [ref=e1135]: "Format: 31/12/2024"
+                              - generic [ref=e1136]:
+                                - generic [ref=e1137]: Time
+                                - generic [ref=e1141]:
+                                  - combobox "Time" [ref=e1144]
+                                  - img [ref=e1148]
+                        - listitem [ref=e1153]:
+                          - generic [ref=e1160]:
+                            - generic [ref=e1161]: Zoom Webinar URL
+                            - textbox "Zoom Webinar URL" [ref=e1163]
+                        - listitem [ref=e1166]:
+                          - generic [ref=e1173]:
+                            - generic [ref=e1174]: CTA_Page
+                            - textbox "CTA_Page" [ref=e1176]
+                        - listitem [ref=e1179]:
+                          - generic [ref=e1185]:
+                            - generic [ref=e1186]: LM Analysis Score
+                            - spinbutton "LM Analysis Score" [ref=e1188]
+                        - listitem [ref=e1191]:
+                          - group "LM auto webinar registration date" [ref=e1199]:
+                            - generic [ref=e1200]: LM auto webinar registration date
+                            - generic [ref=e1203]:
+                              - generic [ref=e1204]:
+                                - group [ref=e1205]:
+                                  - generic [ref=e1206]: Date
+                                  - generic [ref=e1207]:
+                                    - textbox "Date" [ref=e1208]
+                                    - button "Select a date for Date" [ref=e1210] [cursor=pointer]:
+                                      - img [ref=e1212]
+                                      - generic [ref=e1215]: Select a date for Date
+                                - generic [ref=e1216]: "Format: 31/12/2024"
+                              - generic [ref=e1217]:
+                                - generic [ref=e1218]: Time
+                                - generic [ref=e1222]:
+                                  - combobox "Time" [ref=e1225]
+                                  - img [ref=e1229]
+                        - listitem [ref=e1234]:
+                          - generic [ref=e1241]:
+                            - generic [ref=e1242]: UTM_Medium
+                            - textbox "UTM_Medium" [ref=e1244]
+                        - listitem [ref=e1247]:
+                          - generic [ref=e1254]:
+                            - generic [ref=e1255]: UTM_Term
+                            - textbox "UTM_Term" [ref=e1257]
+                - generic [ref=e1263]:
+                  - heading "System Information" [level=3] [ref=e1264]:
+                    - generic "System Information" [ref=e1265]
+                  - list [ref=e1268]:
+                    - generic [ref=e1269]:
+                      - listitem [ref=e1275]:
+                        - generic [ref=e1278]: Created By
+                      - listitem [ref=e1285]:
+                        - generic [ref=e1288]: Last Modified By
+            - generic [ref=e1294]:
+              - generic "Cancel" [ref=e1295]:
+                - button "Cancel" [ref=e1300] [cursor=pointer]
+              - generic "Save & New" [ref=e1301]:
+                - button "Save & New" [ref=e1306] [cursor=pointer]
+              - generic "Save" [ref=e1307]:
+                - button "Save" [ref=e1312] [cursor=pointer]
+          - status [ref=e1314]
+  - generic:
+    - status
+```

@@ -1,0 +1,2 @@
+Verifying Lastname  Displayed value is [*****]
+Verifying email:  Displayed value is [*****]

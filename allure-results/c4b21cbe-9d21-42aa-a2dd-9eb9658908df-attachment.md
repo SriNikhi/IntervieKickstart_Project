@@ -1,0 +1,617 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "Skip to Navigation" [ref=e4] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "Skip to Main Content" [ref=e5] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - generic [ref=e8]:
+        - img [ref=e12]
+        - generic [ref=e15]: Salesforce enforces new security requirements in June 2026.
+        - link "See What's Changing" [ref=e16] [cursor=pointer]:
+          - /url: https://help.salesforce.com/s/articleView?id=005317465&type=1
+        - link "Close" [ref=e17] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - generic [ref=e19]:
+            - img [ref=e21]
+            - generic [ref=e24]: Close
+      - generic [ref=e28]:
+        - generic [ref=e32]:
+          - button "Toggle Panel" [ref=e36] [cursor=pointer]:
+            - img [ref=e40]
+            - generic [ref=e43]: Menu
+          - generic [ref=e48]:
+            - img [ref=e52]
+            - generic [ref=e56]: Sandbox (QASandbox)
+        - button "Show menu" [ref=e65] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: Show menu
+      - generic [ref=e71]:
+        - button "Search" [ref=e77]:
+          - img [ref=e79]
+          - text: Search...
+        - navigation "Global Header" [ref=e82]:
+          - list [ref=e84]:
+            - listitem [ref=e85]:
+              - group [ref=e86]:
+                - button "Add favorite" [ref=e88] [cursor=pointer]:
+                  - generic [ref=e89]:
+                    - img [ref=e93]
+                    - tooltip "Add favorite"
+                - button "Favorites list" [ref=e97] [cursor=pointer]:
+                  - generic [ref=e98]:
+                    - img [ref=e102]
+                    - tooltip "Favorites list"
+            - listitem [ref=e105]:
+              - button "Global Actions" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]:
+                  - img [ref=e116]
+                  - tooltip "Global Actions"
+            - listitem [ref=e119]:
+              - button "Guidance Center" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - img [ref=e126]
+                  - tooltip "Guidance Center"
+            - listitem [ref=e129]:
+              - button "Salesforce Help" [ref=e132] [cursor=pointer]:
+                - generic [ref=e133]:
+                  - img [ref=e137]
+                  - tooltip "Salesforce Help"
+            - listitem [ref=e140]:
+              - button "Setup" [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img [ref=e151]
+                  - tooltip "Setup"
+            - listitem [ref=e154]:
+              - button "Notifications" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]:
+                  - img [ref=e163]
+                  - tooltip "Notifications"
+            - listitem [ref=e167]:
+              - button "View profile" [ref=e170] [cursor=pointer]:
+                - generic [ref=e171]:
+                  - tooltip "View profile"
+    - generic [ref=e175]:
+      - generic [ref=e178]:
+        - generic [ref=e180]:
+          - navigation "App" [ref=e181]:
+            - button "App Launcher" [ref=e183] [cursor=pointer]:
+              - generic [ref=e194]: App Launcher
+          - heading "Sales" [level=1] [ref=e195]:
+            - generic "Sales" [ref=e196]
+        - navigation "Global" [ref=e199]:
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "Home" [ref=e202] [cursor=pointer]:
+                - /url: /lightning/page/home
+                - generic [ref=e203]: Home
+            - listitem [ref=e204] [cursor=pointer]:
+              - link "Leads" [ref=e205]:
+                - /url: /lightning/o/Lead/home
+                - generic [ref=e206]: Leads
+              - button "Leads List" [ref=e210]:
+                - img [ref=e214]
+                - generic [ref=e217]: Leads List
+            - listitem [ref=e218]:
+              - link "Tickets" [ref=e219] [cursor=pointer]:
+                - /url: /lightning/o/Case/home
+                - generic [ref=e220]: Tickets
+              - button "Tickets List" [ref=e224] [cursor=pointer]:
+                - img [ref=e228]
+                - generic [ref=e231]: Tickets List
+            - listitem [ref=e232]:
+              - link "Deals" [ref=e233] [cursor=pointer]:
+                - /url: /lightning/o/Opportunity/home
+                - generic [ref=e234]: Deals
+              - button "Deals List" [ref=e238] [cursor=pointer]:
+                - img [ref=e242]
+                - generic [ref=e245]: Deals List
+            - listitem [ref=e246]:
+              - link "Accounts" [ref=e247] [cursor=pointer]:
+                - /url: /lightning/o/Account/home
+                - generic [ref=e248]: Accounts
+              - button "Accounts List" [ref=e252] [cursor=pointer]:
+                - img [ref=e256]
+                - generic [ref=e259]: Accounts List
+            - listitem [ref=e260]:
+              - link "Contacts" [ref=e261] [cursor=pointer]:
+                - /url: /lightning/o/Contact/home
+                - generic [ref=e262]: Contacts
+              - button "Contacts List" [ref=e266] [cursor=pointer]:
+                - img [ref=e270]
+                - generic [ref=e273]: Contacts List
+            - listitem [ref=e274]:
+              - link "Calendar" [ref=e275] [cursor=pointer]:
+                - /url: /lightning/o/Event/home
+                - generic [ref=e276]: Calendar
+              - button "Calendar List" [ref=e280] [cursor=pointer]:
+                - img [ref=e284]
+                - generic [ref=e287]: Calendar List
+            - listitem [ref=e288]:
+              - link "Forecasts" [ref=e289] [cursor=pointer]:
+                - /url: /lightning/page/forecasting
+                - generic [ref=e290]: Forecasts
+            - listitem [ref=e291]:
+              - link "Dashboards" [ref=e292] [cursor=pointer]:
+                - /url: /lightning/o/Dashboard/home
+                - generic [ref=e293]: Dashboards
+              - button "Dashboards List" [ref=e297] [cursor=pointer]:
+                - img [ref=e301]
+                - generic [ref=e304]: Dashboards List
+            - listitem [ref=e305]:
+              - link "Reports" [ref=e306] [cursor=pointer]:
+                - /url: /lightning/o/Report/home
+                - generic [ref=e307]: Reports
+              - button "Reports List" [ref=e311] [cursor=pointer]:
+                - img [ref=e315]
+                - generic [ref=e318]: Reports List
+            - listitem [ref=e319]:
+              - button "Show more navigation items" [ref=e321] [cursor=pointer]:
+                - generic [ref=e322]: More
+                - img [ref=e326]
+                - generic [ref=e329]: Show more navigation items
+            - listitem [ref=e330]:
+              - button "Edit nav items" [ref=e332] [cursor=pointer]:
+                - img [ref=e334]
+                - generic [ref=e337]: Edit nav items
+      - main [ref=e339]:
+        - generic [ref=e343]:
+          - text: Loading report chart... Loading report chart... Loading report chart...
+          - generic [ref=e350]:
+            - generic [ref=e355]:
+              - generic [ref=e357]:
+                - generic [ref=e363]:
+                  - generic [ref=e372]:
+                    - generic [ref=e376]: Lead
+                    - heading "nikhi *****" [level=1] [ref=e377]:
+                      - generic [ref=e389]: nikhi *****
+                  - generic [ref=e390]:
+                    - generic "Edit" [ref=e391]:
+                      - button "Edit" [ref=e396] [cursor=pointer]
+                    - generic "Schedule Zoom Meeting" [ref=e397]:
+                      - button "Schedule Zoom Meeting" [ref=e402] [cursor=pointer]
+                    - generic "New Deal" [ref=e403]:
+                      - button "New Deal" [ref=e408] [cursor=pointer]
+                    - generic "Convert" [ref=e409]:
+                      - button "Convert" [ref=e414] [cursor=pointer]
+                    - button "Show more actions" [ref=e416] [cursor=pointer]:
+                      - img [ref=e418]
+                      - generic [ref=e421]: Show more actions
+                - article [ref=e427]:
+                  - generic [ref=e428]:
+                    - heading "Path" [level=2] [ref=e429]
+                    - generic [ref=e432]:
+                      - listbox "Path Options" [ref=e437]:
+                        - option "New" [selected] [ref=e438] [cursor=pointer]:
+                          - generic [ref=e439]: New
+                        - option "DCD (Discovery Call Done)" [ref=e440] [cursor=pointer]:
+                          - generic [ref=e441]: DCD (Discovery Call Done)
+                        - option "Ready to Enroll" [ref=e442] [cursor=pointer]:
+                          - generic [ref=e443]: Ready to Enroll
+                        - option "Enrolled" [ref=e444] [cursor=pointer]:
+                          - generic [ref=e445]: Enrolled
+                      - button "Mark Lead Stage as Complete" [ref=e448] [cursor=pointer]:
+                        - img [ref=e452]
+                        - generic [ref=e455]: Mark Lead Stage as Complete
+              - generic [ref=e456]:
+                - generic [ref=e458]:
+                  - generic [ref=e464]:
+                    - heading "Key Information" [level=3] [ref=e465]:
+                      - button "Key Information" [expanded] [ref=e466] [cursor=pointer]:
+                        - img [ref=e470]
+                        - generic "Key Information" [ref=e473]
+                    - list [ref=e476]:
+                      - generic [ref=e480]:
+                        - listitem [ref=e483]:
+                          - generic [ref=e485]:
+                            - generic [ref=e486]: Lead Owner
+                            - generic [ref=e496]: Lead Queue
+                        - listitem [ref=e499]:
+                          - generic [ref=e506]:
+                            - generic [ref=e507]: First Name
+                            - textbox "First Name" [ref=e509]: nikhi
+                        - listitem [ref=e512]:
+                          - generic [ref=e519]:
+                            - generic [ref=e520]: "*Last Name"
+                            - textbox "Last Name" [ref=e522]: "*****"
+                        - listitem [ref=e525]:
+                          - generic [ref=e533]:
+                            - generic [ref=e535]: Lifecycle Stage
+                            - generic [ref=e539]:
+                              - combobox "Lifecycle Stage" [ref=e540] [cursor=pointer]:
+                                - generic [ref=e541]: "--None--"
+                              - img [ref=e545]
+                            - status
+                        - listitem [ref=e550]:
+                          - group "Last Contacted" [ref=e558]:
+                            - generic [ref=e559]: Last Contacted
+                            - generic [ref=e562]:
+                              - generic [ref=e563]:
+                                - group [ref=e564]:
+                                  - generic [ref=e565]: Date
+                                  - generic [ref=e566]:
+                                    - textbox "Date" [ref=e567]
+                                    - button "Select a date for Date" [ref=e569] [cursor=pointer]:
+                                      - img [ref=e571]
+                                      - generic [ref=e574]: Select a date for Date
+                                - generic [ref=e575]: "Format: 31/12/2024"
+                              - generic [ref=e576]:
+                                - generic [ref=e577]: Time
+                                - generic [ref=e581]:
+                                  - combobox "Time" [ref=e584]
+                                  - img [ref=e588]
+                        - listitem [ref=e593]:
+                          - group "Webinar Attended Date" [ref=e601]:
+                            - generic [ref=e602]: Webinar Attended Date
+                            - generic [ref=e605]:
+                              - generic [ref=e606]:
+                                - group [ref=e607]:
+                                  - generic [ref=e608]: Date
+                                  - generic [ref=e609]:
+                                    - textbox "Date" [ref=e610]
+                                    - button "Select a date for Date" [ref=e612] [cursor=pointer]:
+                                      - img [ref=e614]
+                                      - generic [ref=e617]: Select a date for Date
+                                - generic [ref=e618]: "Format: 31/12/2024"
+                              - generic [ref=e619]:
+                                - generic [ref=e620]: Time
+                                - generic [ref=e624]:
+                                  - combobox "Time" [ref=e627]
+                                  - img [ref=e631]
+                        - listitem [ref=e636]:
+                          - generic [ref=e643]:
+                            - generic [ref=e644]: Lead Time Zone
+                            - textbox "Lead Time Zone" [ref=e646]
+                        - listitem [ref=e649]:
+                          - generic [ref=e655]:
+                            - generic [ref=e656]: Lead Score
+                            - spinbutton "Lead Score" [ref=e658]
+                        - listitem [ref=e661]:
+                          - generic [ref=e669]:
+                            - generic [ref=e671]: "*Lead Status"
+                            - generic [ref=e675]:
+                              - combobox "Lead Status" [expanded] [active] [ref=e676] [cursor=pointer]:
+                                - generic [ref=e677]: New
+                              - img [ref=e681]
+                              - listbox "Lead Status" [ref=e684]:
+                                - option "--None--" [ref=e685]:
+                                  - generic [ref=e686]: "--None--"
+                                - option "New" [checked] [selected] [ref=e687]:
+                                  - img [ref=e692]
+                                  - generic [ref=e695]: New
+                                - option "New-Call me later" [ref=e696]:
+                                  - generic [ref=e697]: New-Call me later
+                                - option "Discovery call done" [ref=e698]:
+                                  - generic [ref=e699]: Discovery call done
+                                - option "Interested-Enroll Later" [ref=e700]:
+                                  - generic [ref=e701]: Interested-Enroll Later
+                                - option "Interested-Ready to enroll" [ref=e702]:
+                                  - generic [ref=e703]: Interested-Ready to enroll
+                                - option "Not interested-Pricing" [ref=e704]:
+                                  - generic [ref=e705]: Not interested-Pricing
+                                - option "Not interested-Unsuitable profile" [ref=e706]:
+                                  - generic [ref=e707]: Not interested-Unsuitable profile
+                                - option "Not interested-No plan" [ref=e708]:
+                                  - generic [ref=e709]: Not interested-No plan
+                                - option "Prospecting Interested (NI team only)" [ref=e710]:
+                                  - generic [ref=e711]: Prospecting Interested (NI team only)
+                                - option "Junk" [ref=e712]:
+                                  - generic [ref=e713]: Junk
+                                - option "Enrolled" [ref=e714]:
+                                  - generic [ref=e715]: Enrolled
+                                - option "Old Inactive (DO NOT USE)" [ref=e716]:
+                                  - generic [ref=e717]: Old Inactive (DO NOT USE)
+                                - option "Not Interested-No Response" [ref=e718]:
+                                  - generic [ref=e719]: Not Interested-No Response
+                                - option "New-Non contact" [ref=e720]:
+                                  - generic [ref=e721]: New-Non contact
+                                - option "Follow Up" [ref=e722]:
+                                  - generic [ref=e723]: Follow Up
+                                - option "New-Step 2 Funnel Exit" [ref=e724]:
+                                  - generic [ref=e725]: New-Step 2 Funnel Exit
+                                - option "New-Masterclass-Recording" [ref=e726]:
+                                  - generic [ref=e727]: New-Masterclass-Recording
+                                - option "New-New" [ref=e728]:
+                                  - generic [ref=e729]: New-New
+                                - option "Interested - Follow-up" [ref=e730]:
+                                  - generic [ref=e731]: Interested - Follow-up
+                                - option "PSA Qualified" [ref=e732]:
+                                  - generic [ref=e733]: PSA Qualified
+                                - option "VC done" [ref=e734]:
+                                  - generic [ref=e735]: VC done
+                            - status
+                        - listitem [ref=e738]:
+                          - generic [ref=e745]:
+                            - generic [ref=e746]: Reason for Status Change
+                            - textbox "Reason for Status Change" [ref=e748]
+                        - listitem [ref=e751]:
+                          - generic [ref=e753]:
+                            - generic [ref=e754]: Meeting Booking URL
+                            - generic [ref=e759]: This field is calculated upon save
+                  - generic [ref=e765]:
+                    - heading "Contact Profile" [level=3] [ref=e766]:
+                      - button "Contact Profile" [expanded] [ref=e767] [cursor=pointer]:
+                        - img [ref=e771]
+                        - generic "Contact Profile" [ref=e774]
+                    - list [ref=e777]:
+                      - generic [ref=e781]:
+                        - listitem [ref=e784]:
+                          - generic [ref=e791]:
+                            - generic [ref=e792]: Email Id
+                            - textbox "Email Id" [ref=e794]: "********************"
+                        - listitem [ref=e797]:
+                          - generic [ref=e804]:
+                            - generic [ref=e805]: "*Phone Number"
+                            - textbox "Phone Number" [ref=e807]: "**********"
+                        - listitem [ref=e810]:
+                          - generic [ref=e817]:
+                            - generic [ref=e818]: LinkedIn Id
+                            - textbox "LinkedIn Id" [ref=e820]: "**********"
+                        - listitem [ref=e823]:
+                          - group "Address" [ref=e829]:
+                            - generic [ref=e830]: Address
+                            - generic [ref=e832]:
+                              - status [ref=e833]
+                              - generic [ref=e835]:
+                                - generic [ref=e836]: Street
+                                - textbox "Street" [ref=e838]
+                                - status
+                              - generic [ref=e842]:
+                                - generic [ref=e843]: City
+                                - textbox "City" [ref=e845]
+                              - generic [ref=e846]:
+                                - generic [ref=e849]:
+                                  - generic [ref=e850]: Zip/Postal Code
+                                  - textbox "Zip/Postal Code" [ref=e852]
+                                - generic [ref=e855]:
+                                  - generic [ref=e856]: State/Province
+                                  - textbox "State/Province" [ref=e858]
+                              - generic [ref=e862]:
+                                - generic [ref=e863]: Country
+                                - textbox "Country" [ref=e865]
+                - generic [ref=e866]:
+                  - generic [ref=e872]:
+                    - heading "Tabs" [level=2] [ref=e873]
+                    - generic "Tabs" [ref=e874]:
+                      - generic [ref=e875]:
+                        - heading "Tabs" [level=2] [ref=e876]
+                        - tablist "Tabs" [ref=e878]:
+                          - tab "Activity" [selected] [ref=e879] [cursor=pointer]
+                        - tabpanel "Activity" [ref=e882]:
+                          - generic [ref=e883]:
+                            - button "Send Email" [ref=e888] [cursor=pointer]:
+                              - img [ref=e890]
+                              - text: Send Email
+                            - generic [ref=e897]:
+                              - heading "Activity Publisher" [level=2] [ref=e898]
+                              - generic [ref=e899]:
+                                - group [ref=e900]:
+                                  - generic [ref=e902]:
+                                    - button "New Task" [ref=e903] [cursor=pointer]:
+                                      - generic [ref=e905]:
+                                        - img [ref=e907]
+                                        - generic [ref=e910]: New Task
+                                      - generic: New Task
+                                    - generic [ref=e911]:
+                                      - button "No Additional New Task Actions" [disabled]:
+                                        - generic:
+                                          - img
+                                        - generic: No Additional New Task Actions
+                                - group [ref=e912]:
+                                  - generic [ref=e914]:
+                                    - button "New Event" [ref=e915] [cursor=pointer]:
+                                      - generic [ref=e917]:
+                                        - img [ref=e919]
+                                        - generic [ref=e922]: New Event
+                                      - generic: New Event
+                                    - button "More New Event Actions" [ref=e924] [cursor=pointer]:
+                                      - img [ref=e926]
+                                      - generic [ref=e929]: More New Event Actions
+                                - group [ref=e930]:
+                                  - generic [ref=e932]:
+                                    - button "Email" [ref=e933] [cursor=pointer]:
+                                      - generic [ref=e935]:
+                                        - img [ref=e937]
+                                        - generic [ref=e940]: Email
+                                      - generic: Email
+                                    - button "More Email Actions" [ref=e942] [cursor=pointer]:
+                                      - img [ref=e944]
+                                      - generic [ref=e947]: More Email Actions
+                              - heading "Activity Timeline" [level=2] [ref=e948]
+                              - generic [ref=e950]:
+                                - link "Skip to the bottom of the activity timeline" [ref=e951] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                                - generic [ref=e953]:
+                                  - generic [ref=e955]: "Filters: All time • All activities • Email, Events, and Tasks"
+                                  - button "Timeline Settings" [ref=e956] [cursor=pointer]:
+                                    - img [ref=e958]
+                                    - generic [ref=e961]: Timeline Settings
+                                - generic [ref=e964]:
+                                  - button "Refresh" [ref=e965] [cursor=pointer]
+                                  - text: •
+                                  - button "Expand All. Show details for activities in the timeline." [ref=e966] [cursor=pointer]: Expand All
+                                  - text: •
+                                  - button "View All" [ref=e967] [cursor=pointer]
+                                - generic [ref=e969]:
+                                  - heading "Upcoming & Overdue" [level=3] [ref=e970]:
+                                    - button "Upcoming & Overdue" [expanded] [ref=e971] [cursor=pointer]:
+                                      - img [ref=e973]
+                                      - text: Upcoming & Overdue
+                                  - generic [ref=e976]:
+                                    - generic:
+                                      - list
+                                    - generic [ref=e979]:
+                                      - text: No activities to show.
+                                      - text: Get started by sending an email, scheduling a task, and more.
+                                - status [ref=e980]:
+                                  - generic [ref=e982]:
+                                    - img [ref=e986]
+                                    - generic [ref=e989]: information
+                                  - paragraph [ref=e991]: To change what's shown, try changing your filters.
+                                - button "Show All Activities" [ref=e993] [cursor=pointer]
+                                - link "Skip to the top of the activity timeline" [ref=e994] [cursor=pointer]:
+                                  - /url: javascript:void(0);
+                            - article "Notes" [ref=e1004]:
+                              - generic [ref=e1005]:
+                                - heading "Notes (0)" [level=2] [ref=e1011]:
+                                  - link "Notes (0)" [ref=e1012] [cursor=pointer]:
+                                    - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/AttachedContentNotes/view
+                                    - generic "Notes" [ref=e1013]
+                                    - generic "(0)" [ref=e1014]
+                                - button "Show actions for Notes" [ref=e1018] [cursor=pointer]:
+                                  - generic [ref=e1020]:
+                                    - img [ref=e1022]
+                                    - generic [ref=e1025]: Show actions for Notes
+                  - generic [ref=e1031]:
+                    - article "Lead Events" [ref=e1037]:
+                      - generic [ref=e1042]:
+                        - generic [ref=e1044]:
+                          - img [ref=e1048]
+                          - heading "Lead Events (0)" [level=2] [ref=e1050]:
+                            - link "Lead Events (0)" [ref=e1051] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Lead_Events__r/view
+                              - generic "Lead Events" [ref=e1052]
+                              - generic "(0)" [ref=e1053]
+                        - button "Show actions for Lead Events" [ref=e1058] [cursor=pointer]:
+                          - img [ref=e1060]
+                          - generic [ref=e1063]: Show actions for Lead Events
+                    - article "Deal" [ref=e1069]:
+                      - generic [ref=e1076]:
+                        - img [ref=e1080]
+                        - heading "Deal (0)" [level=2] [ref=e1082]:
+                          - link "Deal (0)" [ref=e1083] [cursor=pointer]:
+                            - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Opportunities__r/view
+                            - generic "Deal" [ref=e1084]
+                            - generic "(0)" [ref=e1085]
+                    - article "Ticket" [ref=e1091]:
+                      - generic [ref=e1096]:
+                        - generic [ref=e1098]:
+                          - img [ref=e1102]
+                          - heading "Ticket (0)" [level=2] [ref=e1104]:
+                            - link "Ticket (0)" [ref=e1105] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Cases__r/view
+                              - generic "Ticket" [ref=e1106]
+                              - generic "(0)" [ref=e1107]
+                        - button "Show actions for Ticket" [ref=e1112] [cursor=pointer]:
+                          - img [ref=e1114]
+                          - generic [ref=e1117]: Show actions for Ticket
+                    - article "Legacy Contact Events Webinars" [ref=e1123]:
+                      - generic [ref=e1128]:
+                        - generic [ref=e1130]:
+                          - img [ref=e1134]
+                          - heading "Legacy Contact Events Webinars (0)" [level=2] [ref=e1136]:
+                            - link "Legacy Contact Events Webinars (0)" [ref=e1137] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Legacy_Contact_Events_Webinars__r/view
+                              - generic "Legacy Contact Events Webinars" [ref=e1138]
+                              - generic "(0)" [ref=e1139]
+                        - button "Show actions for Legacy Contact Events Webinars" [ref=e1144] [cursor=pointer]:
+                          - img [ref=e1146]
+                          - generic [ref=e1149]: Show actions for Legacy Contact Events Webinars
+                    - article "Legacy Contact Lead Ads Analytics" [ref=e1155]:
+                      - generic [ref=e1160]:
+                        - generic [ref=e1162]:
+                          - img [ref=e1166]
+                          - heading "Legacy Contact Lead Ads Analytics (0)" [level=2] [ref=e1168]:
+                            - link "Legacy Contact Lead Ads Analytics (0)" [ref=e1169] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Legacy_Contact_Lead_Ads_Analytics__r/view
+                              - generic "Legacy Contact Lead Ads Analytics" [ref=e1170]
+                              - generic "(0)" [ref=e1171]
+                        - button "Show actions for Legacy Contact Lead Ads Analytics" [ref=e1176] [cursor=pointer]:
+                          - img [ref=e1178]
+                          - generic [ref=e1181]: Show actions for Legacy Contact Lead Ads Analytics
+                    - article "Legacy Contact Marketing Activitys" [ref=e1187]:
+                      - generic [ref=e1192]:
+                        - generic [ref=e1194]:
+                          - img [ref=e1198]
+                          - heading "Legacy Contact Marketing Activitys (0)" [level=2] [ref=e1200]:
+                            - link "Legacy Contact Marketing Activitys (0)" [ref=e1201] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Legacy_Contact_Marketing_Activitys__r/view
+                              - generic "Legacy Contact Marketing Activitys" [ref=e1202]
+                              - generic "(0)" [ref=e1203]
+                        - button "Show actions for Legacy Contact Marketing Activitys" [ref=e1208] [cursor=pointer]:
+                          - img [ref=e1210]
+                          - generic [ref=e1213]: Show actions for Legacy Contact Marketing Activitys
+                    - article "Legacy Contact Sales Qualifications" [ref=e1219]:
+                      - generic [ref=e1224]:
+                        - generic [ref=e1226]:
+                          - img [ref=e1230]
+                          - heading "Legacy Contact Sales Qualifications (0)" [level=2] [ref=e1232]:
+                            - link "Legacy Contact Sales Qualifications (0)" [ref=e1233] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Legacy_Contact_Sales_Qualifications__r/view
+                              - generic "Legacy Contact Sales Qualifications" [ref=e1234]
+                              - generic "(0)" [ref=e1235]
+                        - button "Show actions for Legacy Contact Sales Qualifications" [ref=e1240] [cursor=pointer]:
+                          - img [ref=e1242]
+                          - generic [ref=e1245]: Show actions for Legacy Contact Sales Qualifications
+                    - article "Legacy Contact Communication Analytics" [ref=e1251]:
+                      - generic [ref=e1256]:
+                        - generic [ref=e1258]:
+                          - img [ref=e1262]
+                          - heading "Legacy Contact Communication Analytics (0)" [level=2] [ref=e1264]:
+                            - link "Legacy Contact Communication Analytics (0)" [ref=e1265] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000KYBLhMAP/related/Legacy_Contact_Communication_Analyticss__r/view
+                              - generic "Legacy Contact Communication Analytics" [ref=e1266]
+                              - generic "(0)" [ref=e1267]
+                        - button "Show actions for Legacy Contact Communication Analytics" [ref=e1272] [cursor=pointer]:
+                          - img [ref=e1274]
+                          - generic [ref=e1277]: Show actions for Legacy Contact Communication Analytics
+                    - article [ref=e1284]:
+                      - generic [ref=e1285]:
+                        - img [ref=e1287]
+                        - heading "Contacts Extendeds" [level=2] [ref=e1288]
+                    - article [ref=e1296]:
+                      - generic [ref=e1297]:
+                        - img [ref=e1299]
+                        - heading "Legacy Contact Lifecycle Details" [level=2] [ref=e1300]
+                    - article [ref=e1307]:
+                      - generic [ref=e1308]:
+                        - img [ref=e1310]
+                        - heading "Legacy Contact Learning Mentorships" [level=2] [ref=e1311]
+                    - article [ref=e1318]:
+                      - generic [ref=e1319]:
+                        - img [ref=e1321]
+                        - heading "Legacy Contact Lead Intelligences" [level=2] [ref=e1322]
+                    - article [ref=e1329]:
+                      - generic [ref=e1330]:
+                        - img [ref=e1332]
+                        - heading "Legacy Contact Admission Qualifications" [level=2] [ref=e1333]
+                    - article [ref=e1340]:
+                      - generic [ref=e1341]:
+                        - img [ref=e1343]
+                        - heading "Legacy Lead Events" [level=2] [ref=e1344]
+                    - article [ref=e1351]:
+                      - generic [ref=e1352]:
+                        - img [ref=e1354]
+                        - heading "Lead History" [level=2] [ref=e1355]
+                    - article [ref=e1362]:
+                      - generic [ref=e1363]:
+                        - img [ref=e1365]
+                        - heading "Lead Contact Historys" [level=2] [ref=e1366]
+                    - article [ref=e1373]:
+                      - generic [ref=e1374]:
+                        - img [ref=e1376]
+                        - heading "Notes" [level=2] [ref=e1377]
+            - generic [ref=e1380]:
+              - generic [ref=e1383]:
+                - generic "Cancel" [ref=e1384]:
+                  - button "Cancel" [ref=e1389] [cursor=pointer]
+                - generic "Save" [ref=e1390]:
+                  - button "Save" [ref=e1395] [cursor=pointer]
+              - generic [ref=e1396]: "* = Required Information"
+    - generic:
+      - contentinfo "Utility Bar":
+        - list [ref=e1400]:
+          - listitem [ref=e1401]:
+            - button "Omni-Channel" [ref=e1404] [cursor=pointer]:
+              - img [ref=e1408]
+              - generic [ref=e1412]: Omni-Channel
+          - listitem [ref=e1413]:
+            - button "To Do List" [ref=e1416] [cursor=pointer]:
+              - img [ref=e1420]
+              - generic [ref=e1423]: To Do List
+  - generic:
+    - status
+```

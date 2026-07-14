@@ -1,0 +1,637 @@
+# Page snapshot
+
+```yaml
+- generic [active]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "Skip to Navigation" [ref=e4] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "Skip to Main Content" [ref=e5] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - generic [ref=e8]:
+        - img [ref=e12]
+        - generic [ref=e15]: Salesforce enforces new security requirements in June 2026.
+        - link "See What's Changing" [ref=e16] [cursor=pointer]:
+          - /url: https://help.salesforce.com/s/articleView?id=005317465&type=1
+        - link "Close" [ref=e17] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - generic [ref=e19]:
+            - img [ref=e21]
+            - generic [ref=e24]: Close
+      - generic [ref=e28]:
+        - generic [ref=e32]:
+          - button "Toggle Panel" [ref=e36] [cursor=pointer]:
+            - img [ref=e40]
+            - generic [ref=e43]: Menu
+          - generic [ref=e48]:
+            - img [ref=e52]
+            - generic [ref=e56]: Sandbox (QASandbox)
+        - button "Show menu" [ref=e65] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: Show menu
+      - generic [ref=e71]:
+        - button "Search" [ref=e77]:
+          - img [ref=e79]
+          - text: Search...
+        - navigation "Global Header" [ref=e82]:
+          - list [ref=e84]:
+            - listitem [ref=e85]:
+              - group [ref=e86]:
+                - button "Add favorite" [ref=e88] [cursor=pointer]:
+                  - generic [ref=e89]:
+                    - img [ref=e93]
+                    - tooltip "Add favorite"
+                - button "Favorites list" [ref=e97] [cursor=pointer]:
+                  - generic [ref=e98]:
+                    - img [ref=e102]
+                    - tooltip "Favorites list"
+            - listitem [ref=e105]:
+              - button "Global Actions" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]:
+                  - img [ref=e116]
+                  - tooltip "Global Actions"
+            - listitem [ref=e119]:
+              - button "Guidance Center" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - img [ref=e126]
+                  - tooltip "Guidance Center"
+            - listitem [ref=e129]:
+              - button "Salesforce Help" [ref=e132] [cursor=pointer]:
+                - generic [ref=e133]:
+                  - img [ref=e137]
+                  - tooltip "Salesforce Help"
+            - listitem [ref=e140]:
+              - button "Setup" [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img [ref=e151]
+                  - tooltip "Setup"
+            - listitem [ref=e154]:
+              - button "Notifications" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]:
+                  - img [ref=e163]
+                  - tooltip "Notifications"
+            - listitem [ref=e167]:
+              - button "View profile" [ref=e170] [cursor=pointer]:
+                - generic [ref=e171]:
+                  - tooltip "View profile"
+    - generic [ref=e175]:
+      - generic [ref=e178]:
+        - generic [ref=e180]:
+          - navigation "App" [ref=e181]:
+            - button "App Launcher" [ref=e183] [cursor=pointer]:
+              - generic [ref=e194]: App Launcher
+          - heading "Sales" [level=1] [ref=e195]:
+            - generic "Sales" [ref=e196]
+        - navigation "Global" [ref=e199]:
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "Leads" [ref=e202] [cursor=pointer]:
+                - /url: /lightning/o/Lead/home
+                - generic [ref=e203]: Leads
+              - button "Leads List" [ref=e207] [cursor=pointer]:
+                - img [ref=e211]
+                - generic [ref=e214]: Leads List
+            - listitem [ref=e215]:
+              - link "Deals" [ref=e216] [cursor=pointer]:
+                - /url: /lightning/o/Opportunity/home
+                - generic [ref=e217]: Deals
+              - button "Deals List" [ref=e221] [cursor=pointer]:
+                - img [ref=e225]
+                - generic [ref=e228]: Deals List
+            - listitem [ref=e229] [cursor=pointer]:
+              - link "Tickets" [ref=e230]:
+                - /url: /lightning/o/Case/home
+                - generic [ref=e231]: Tickets
+              - button "Tickets List" [ref=e235]:
+                - img [ref=e239]
+                - generic [ref=e242]: Tickets List
+            - listitem [ref=e243]:
+              - link "Calendar" [ref=e244] [cursor=pointer]:
+                - /url: /lightning/o/Event/home
+                - generic [ref=e245]: Calendar
+              - button "Calendar List" [ref=e249] [cursor=pointer]:
+                - img [ref=e253]
+                - generic [ref=e256]: Calendar List
+            - listitem [ref=e257]:
+              - link "Reports" [ref=e258] [cursor=pointer]:
+                - /url: /lightning/o/Report/home
+                - generic [ref=e259]: Reports
+              - button "Reports List" [ref=e263] [cursor=pointer]:
+                - img [ref=e267]
+                - generic [ref=e270]: Reports List
+            - listitem [ref=e271]:
+              - button "Edit nav items" [ref=e273] [cursor=pointer]:
+                - img [ref=e275]
+                - generic [ref=e278]: Edit nav items
+      - main [ref=e280]:
+        - generic [ref=e296]:
+          - generic [ref=e306]:
+            - heading "Ticket 00001248" [level=1] [ref=e313]:
+              - generic [ref=e315]: Ticket
+              - generic [ref=e316]: "00001248"
+            - generic [ref=e321]:
+              - generic "Edit" [ref=e322]:
+                - button "Edit" [ref=e327] [cursor=pointer]
+              - generic "Send CSAT Survey" [ref=e328]:
+                - button "Send CSAT Survey" [ref=e333] [cursor=pointer]
+          - generic [ref=e335]:
+            - generic [ref=e337]:
+              - generic [ref=e343]:
+                - heading "Ticket Information" [level=3] [ref=e344]:
+                  - button "Ticket Information" [expanded] [ref=e345] [cursor=pointer]:
+                    - img [ref=e349]
+                    - generic "Ticket Information" [ref=e352]
+                - list [ref=e355]:
+                  - generic [ref=e356]:
+                    - generic [ref=e359]:
+                      - listitem [ref=e362]:
+                        - generic [ref=e364]:
+                          - generic [ref=e365]: Lead
+                          - generic [ref=e366]:
+                            - generic [ref=e372]:
+                              - link "LR_1 ***" [ref=e373] [cursor=pointer]:
+                                - /url: /lightning/r/Lead/00QBg00000JKOCwMAP/view
+                                - generic [ref=e377]: LR_1 ***
+                              - button "Preview" [ref=e379] [cursor=pointer]:
+                                - img [ref=e381]
+                                - generic [ref=e384]: Preview
+                            - button "Edit Lead" [ref=e385] [cursor=pointer]:
+                              - generic [ref=e387]: Edit Lead
+                      - listitem [ref=e390]:
+                        - generic [ref=e392]:
+                          - generic [ref=e393]: Ticket Owner
+                          - generic [ref=e398]:
+                            - generic [ref=e405]:
+                              - link "Srinikhi PA" [ref=e406] [cursor=pointer]:
+                                - /url: /lightning/r/Name/005Bg000008bJC0IAM/view
+                                - generic [ref=e410]: Srinikhi PA
+                              - button "Preview" [ref=e412] [cursor=pointer]:
+                                - img [ref=e414]
+                                - generic [ref=e417]: Preview
+                            - button "Change Owner" [ref=e419] [cursor=pointer]:
+                              - img [ref=e421]
+                              - generic [ref=e424]: Change Owner
+                      - listitem [ref=e427]:
+                        - generic [ref=e429]:
+                          - generic [ref=e430]: Group
+                          - button "Edit Group" [ref=e432] [cursor=pointer]:
+                            - generic [ref=e434]: Edit Group
+                      - listitem [ref=e437]:
+                        - generic [ref=e439]:
+                          - generic [ref=e440]: SLA status
+                          - button "Edit SLA status" [ref=e442] [cursor=pointer]:
+                            - generic [ref=e444]: Edit SLA status
+                      - listitem [ref=e447]:
+                        - generic [ref=e449]:
+                          - generic [ref=e450]: Status
+                          - generic [ref=e451]:
+                            - generic [ref=e453]: Escalated
+                            - button "Edit Status" [ref=e454] [cursor=pointer]:
+                              - generic [ref=e456]: Edit Status
+                      - listitem [ref=e459]:
+                        - generic [ref=e461]:
+                          - generic [ref=e462]: Escalation History
+                          - generic [ref=e463]:
+                            - generic [ref=e465]: open for 48hrs|2026-04-22 13:00:02;urgent priority|2026-06-10 14:29:46;high priority|2026-06-10 14:29:47;
+                            - button "Edit Escalation History" [ref=e466] [cursor=pointer]:
+                              - generic [ref=e468]: Edit Escalation History
+                      - listitem [ref=e471]:
+                        - generic [ref=e473]:
+                          - generic [ref=e474]: Severity
+                          - generic [ref=e475]:
+                            - generic [ref=e477]: High
+                            - button "Edit Severity" [ref=e478] [cursor=pointer]:
+                              - generic [ref=e480]: Edit Severity
+                      - listitem [ref=e483]:
+                        - generic [ref=e485]:
+                          - generic [ref=e486]: Subject
+                          - generic [ref=e487]:
+                            - generic [ref=e489]: kdmklwqedm
+                            - button "Edit Subject" [ref=e490] [cursor=pointer]:
+                              - generic [ref=e492]: Edit Subject
+                      - listitem [ref=e495]:
+                        - generic [ref=e497]:
+                          - generic [ref=e498]: Description
+                          - generic [ref=e499]:
+                            - generic [ref=e501]: wd lkwqmd
+                            - button "Edit Description" [ref=e502] [cursor=pointer]:
+                              - generic [ref=e504]: Edit Description
+                      - listitem [ref=e507]:
+                        - generic [ref=e509]:
+                          - generic [ref=e510]: Parent Case
+                          - button "Edit Parent Case" [ref=e513] [cursor=pointer]:
+                            - generic [ref=e515]: Edit Parent Case
+                      - listitem [ref=e518]:
+                        - generic [ref=e520]:
+                          - generic [ref=e521]: SLA Applied
+                          - generic [ref=e522]:
+                            - generic [ref=e527]:
+                              - generic "False" [ref=e528]:
+                                - generic [ref=e529]:
+                                  - img [ref=e531]
+                                  - generic [ref=e534]: "False"
+                              - generic [ref=e535]: SLA Applied
+                            - button "Edit SLA Applied" [ref=e536] [cursor=pointer]:
+                              - generic [ref=e538]: Edit SLA Applied
+                    - generic [ref=e541]:
+                      - listitem [ref=e544]:
+                        - generic [ref=e546]:
+                          - generic [ref=e547]: Ticket Origin
+                          - button "Edit Ticket Origin" [ref=e549] [cursor=pointer]:
+                            - generic [ref=e551]: Edit Ticket Origin
+                      - listitem [ref=e554]:
+                        - generic [ref=e556]:
+                          - generic [ref=e557]: Escalated
+                          - generic [ref=e558]:
+                            - generic [ref=e563]:
+                              - generic "True" [ref=e564]:
+                                - generic [ref=e565]:
+                                  - img [ref=e567]
+                                  - generic [ref=e570]: "True"
+                              - generic [ref=e571]: Escalated
+                            - button "Edit Escalated" [ref=e572] [cursor=pointer]:
+                              - generic [ref=e574]: Edit Escalated
+                      - listitem [ref=e577]:
+                        - generic [ref=e579]:
+                          - generic [ref=e580]: Category
+                          - button "Edit Category" [ref=e582] [cursor=pointer]:
+                            - generic [ref=e584]: Edit Category
+                      - listitem [ref=e587]:
+                        - generic [ref=e589]:
+                          - generic [ref=e590]: Elapsed Time
+                          - button "Edit Elapsed Time" [ref=e592] [cursor=pointer]:
+                            - generic [ref=e594]: Edit Elapsed Time
+                      - listitem [ref=e597]:
+                        - generic [ref=e599]:
+                          - generic [ref=e600]: Cohorts
+                          - button "Edit Cohorts" [ref=e602] [cursor=pointer]:
+                            - generic [ref=e604]: Edit Cohorts
+                      - listitem [ref=e607]:
+                        - generic [ref=e609]:
+                          - generic [ref=e610]: Student Latest Program Type
+                          - button "Edit Student Latest Program Type" [ref=e612] [cursor=pointer]:
+                            - generic [ref=e614]: Edit Student Latest Program Type
+                      - listitem [ref=e617]:
+                        - generic [ref=e619]:
+                          - generic [ref=e620]: Job Title
+                          - button "Edit Job Title" [ref=e622] [cursor=pointer]:
+                            - generic [ref=e624]: Edit Job Title
+              - generic [ref=e630]:
+                - heading "System Information" [level=3] [ref=e631]:
+                  - button "System Information" [expanded] [ref=e632] [cursor=pointer]:
+                    - img [ref=e636]
+                    - generic "System Information" [ref=e639]
+                - list [ref=e642]:
+                  - generic [ref=e643]:
+                    - listitem [ref=e649]:
+                      - generic [ref=e651]:
+                        - generic [ref=e652]: Created By
+                        - generic [ref=e656]:
+                          - generic [ref=e662]:
+                            - link "Srinikhi PA" [ref=e663] [cursor=pointer]:
+                              - /url: /lightning/r/User/005Bg000008bJC0IAM/view
+                              - generic [ref=e667]: Srinikhi PA
+                            - button "Preview" [ref=e669] [cursor=pointer]:
+                              - img [ref=e671]
+                              - generic [ref=e674]: Preview
+                          - text: ", 20/04/2026, 11:54 am"
+                    - listitem [ref=e680]:
+                      - generic [ref=e682]:
+                        - generic [ref=e683]: Last Modified By
+                        - generic [ref=e687]:
+                          - generic [ref=e693]:
+                            - link "Dattu A" [ref=e694] [cursor=pointer]:
+                              - /url: /lightning/r/User/005Bg000008W2BlIAK/view
+                              - generic [ref=e698]: Dattu A
+                            - button "Preview" [ref=e700] [cursor=pointer]:
+                              - img [ref=e702]
+                              - generic [ref=e705]: Preview
+                          - text: ", 10/06/2026, 2:30 pm"
+            - generic [ref=e706]:
+              - generic [ref=e712]:
+                - heading "Tabs" [level=2] [ref=e713]
+                - generic "Tabs" [ref=e714]:
+                  - generic [ref=e715]:
+                    - heading "Tabs" [level=2] [ref=e716]
+                    - tablist "Tabs" [ref=e718]:
+                      - tab "Activity" [selected] [ref=e719] [cursor=pointer]
+                    - tabpanel "Activity" [ref=e722]:
+                      - generic [ref=e723]:
+                        - button "Send Email" [ref=e728] [cursor=pointer]:
+                          - img [ref=e730]
+                          - text: Send Email
+                        - generic [ref=e737]:
+                          - generic [ref=e738]:
+                            - tablist [ref=e739]:
+                              - tab "Log a Call" [selected] [ref=e740] [cursor=pointer]: Log a Call
+                              - tab "New Task" [ref=e741] [cursor=pointer]: New Task
+                              - tab "New Event" [ref=e742] [cursor=pointer]: New Event
+                              - tab "Email" [ref=e743] [cursor=pointer]: Email
+                            - tabpanel [ref=e744]:
+                              - generic [ref=e746]:
+                                - button "Recap your call..." [ref=e747] [cursor=pointer]:
+                                  - generic [ref=e748]: Recap your call...
+                                - button "Add" [ref=e749] [cursor=pointer]:
+                                  - generic [ref=e750]: Add
+                          - region "Feed" [ref=e751]:
+                            - generic [ref=e752]:
+                              - generic [ref=e754]:
+                                - button "Most Recent Activity" [ref=e760] [cursor=pointer]:
+                                  - generic [ref=e761]:
+                                    - text: Most Recent Activity
+                                    - img [ref=e765]
+                                - generic [ref=e769]:
+                                  - generic [ref=e774]:
+                                    - searchbox "Search this feed..." [ref=e775]
+                                    - img [ref=e776]
+                                  - button "Expand all visible posts" [ref=e779] [cursor=pointer]:
+                                    - img [ref=e781]
+                                    - generic [ref=e784]: Expand all visible posts
+                                  - button "Refresh this feed" [ref=e785] [cursor=pointer]:
+                                    - generic [ref=e786]: Refresh this feed
+                                    - img [ref=e790]
+                              - generic [ref=e795]:
+                                - button "Refresh this feed" [ref=e798] [cursor=pointer]:
+                                  - img [ref=e800]
+                                  - generic [ref=e803]: Refresh this feed
+                                - generic [ref=e804]:
+                                  - link "Skip Feed" [ref=e805] [cursor=pointer]:
+                                    - /url: javascript:void(0);
+                                  - list [ref=e807]:
+                                    - listitem [ref=e808]:
+                                      - article [ref=e810]:
+                                        - generic [ref=e812] [cursor=pointer]:
+                                          - button "Click to collapse post" [expanded] [ref=e815]:
+                                            - img [ref=e819]
+                                            - generic [ref=e822]: Click to collapse post
+                                          - generic [ref=e824]:
+                                            - generic [ref=e826]:
+                                              - generic [ref=e827]: System
+                                              - link "10 June 2026 at 2:29 pm" [ref=e830]:
+                                                - /url: /lightning/r/0DgBg0000047R4PKAU/view
+                                            - generic [ref=e832]:
+                                              - img [ref=e837]
+                                              - generic [ref=e842]: Ticket updated
+                                        - generic [ref=e844]:
+                                          - list [ref=e845]:
+                                            - listitem [ref=e846]:
+                                              - generic [ref=e847]: "Severity:"
+                                              - text: High to High
+                                            - listitem [ref=e848]:
+                                              - generic [ref=e849]: "Severity:"
+                                              - text: High to High
+                                            - listitem [ref=e850]:
+                                              - generic [ref=e851]: "Severity:"
+                                              - text: Urgent to High
+                                          - link "Show All Updates" [ref=e853] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                    - listitem [ref=e854]:
+                                      - article [ref=e857]:
+                                        - generic [ref=e859]:
+                                          - generic [ref=e861] [cursor=pointer]:
+                                            - button "Click to expand post" [ref=e864]:
+                                              - img [ref=e868]
+                                              - generic [ref=e871]: Click to expand post
+                                            - generic [ref=e873]:
+                                              - generic [ref=e875]:
+                                                - link "Dattu A" [ref=e878]:
+                                                  - /url: /lightning/r/005Bg000008W2BlIAK/view
+                                                - link "12 May 2026 at 11:43 am" [ref=e881]:
+                                                  - /url: /lightning/r/0D5Bg00000OqhhQKAR/view
+                                              - generic [ref=e883]:
+                                                - img [ref=e888]
+                                                - generic [ref=e893]: Child Case 00001253 was resolved by Agent .
+                                          - link "Actions for this Feed Item" [ref=e895] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                            - generic [ref=e897]:
+                                              - img [ref=e899]
+                                              - generic [ref=e902]: Actions for this Feed Item
+                                    - listitem [ref=e903]:
+                                      - article [ref=e906]:
+                                        - generic [ref=e908]:
+                                          - generic [ref=e910] [cursor=pointer]:
+                                            - button "Click to expand post" [ref=e913]:
+                                              - img [ref=e917]
+                                              - generic [ref=e920]: Click to expand post
+                                            - generic [ref=e922]:
+                                              - generic [ref=e924]:
+                                                - link "Dattu A" [ref=e927]:
+                                                  - /url: /lightning/r/005Bg000008W2BlIAK/view
+                                                - link "12 May 2026 at 11:42 am" [ref=e930]:
+                                                  - /url: /lightning/r/0D5Bg00000OqnGXKAZ/view
+                                              - generic [ref=e932]:
+                                                - img [ref=e937]
+                                                - generic [ref=e942]: Child Case 00GBg000002Z2KMMA0 received a new internal comment testing
+                                          - link "Actions for this Feed Item" [ref=e944] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                            - generic [ref=e946]:
+                                              - img [ref=e948]
+                                              - generic [ref=e951]: Actions for this Feed Item
+                                    - listitem [ref=e952]:
+                                      - article [ref=e955]:
+                                        - generic [ref=e957]:
+                                          - generic [ref=e959] [cursor=pointer]:
+                                            - button "Click to expand post" [ref=e962]:
+                                              - img [ref=e966]
+                                              - generic [ref=e969]: Click to expand post
+                                            - generic [ref=e971]:
+                                              - generic [ref=e973]:
+                                                - link "Dattu A" [ref=e976]:
+                                                  - /url: /lightning/r/005Bg000008W2BlIAK/view
+                                                - link "6 May 2026 at 3:01 pm" [ref=e979]:
+                                                  - /url: /lightning/r/0D5Bg00000Ol52rKAB/view
+                                              - generic [ref=e981]:
+                                                - img [ref=e986]
+                                                - generic [ref=e990]: Ticket status updated
+                                          - link "Actions for this Feed Item" [ref=e992] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                            - generic [ref=e994]:
+                                              - img [ref=e996]
+                                              - generic [ref=e999]: Actions for this Feed Item
+                                    - listitem [ref=e1000]:
+                                      - article [ref=e1003]:
+                                        - generic [ref=e1005]:
+                                          - generic [ref=e1007] [cursor=pointer]:
+                                            - button "Click to expand post" [ref=e1010]:
+                                              - img [ref=e1014]
+                                              - generic [ref=e1017]: Click to expand post
+                                            - generic [ref=e1019]:
+                                              - generic [ref=e1021]:
+                                                - link "Srinikhi PA" [ref=e1024]:
+                                                  - /url: /lightning/r/005Bg000008bJC0IAM/view
+                                                - link "20 April 2026 at 12:16 pm" [ref=e1027]:
+                                                  - /url: /lightning/r/0D5Bg00000OWJwGKAX/view
+                                              - generic [ref=e1029]:
+                                                - img [ref=e1034]
+                                                - generic [ref=e1038]:
+                                                  - img [ref=e1040]
+                                                  - generic [ref=e1043]: Internal Post
+                                                - generic [ref=e1045]: vmfmvklflmv
+                                          - link "Actions for this Feed Item" [ref=e1047] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                            - generic [ref=e1049]:
+                                              - img [ref=e1051]
+                                              - generic [ref=e1054]: Actions for this Feed Item
+                                    - listitem [ref=e1055]:
+                                      - article [ref=e1058]:
+                                        - generic [ref=e1060]:
+                                          - generic [ref=e1062] [cursor=pointer]:
+                                            - button "Click to expand post" [ref=e1065]:
+                                              - img [ref=e1069]
+                                              - generic [ref=e1072]: Click to expand post
+                                            - generic [ref=e1074]:
+                                              - generic [ref=e1076]:
+                                                - link "Srinikhi PA" [ref=e1079]:
+                                                  - /url: /lightning/r/005Bg000008bJC0IAM/view
+                                                - link "20 April 2026 at 12:15 pm" [ref=e1082]:
+                                                  - /url: /lightning/r/0D5Bg00000OWLgHKAX/view
+                                              - generic [ref=e1084]:
+                                                - img [ref=e1089]
+                                                - generic [ref=e1093]:
+                                                  - img [ref=e1095]
+                                                  - generic [ref=e1098]: Internal Post
+                                                - generic [ref=e1100]: vmkfmvfmv
+                                          - link "Actions for this Feed Item" [ref=e1102] [cursor=pointer]:
+                                            - /url: javascript:void(0);
+                                            - generic [ref=e1104]:
+                                              - img [ref=e1106]
+                                              - generic [ref=e1109]: Actions for this Feed Item
+                                  - generic [ref=e1110]: End of Feed
+                                - status [ref=e1112]: 6 Chatter Feed Items
+                        - generic [ref=e1117]:
+                          - heading "Activity Publisher" [level=2] [ref=e1118]
+                          - heading "Activity Timeline" [level=2] [ref=e1119]
+                          - generic [ref=e1121]:
+                            - link "Skip to the bottom of the activity timeline" [ref=e1122] [cursor=pointer]:
+                              - /url: javascript:void(0);
+                            - generic [ref=e1124]:
+                              - generic [ref=e1126]: "Filters: All time • All activities • All types"
+                              - button "Timeline Settings" [ref=e1127] [cursor=pointer]:
+                                - img [ref=e1129]
+                                - generic [ref=e1132]: Timeline Settings
+                            - generic [ref=e1135]:
+                              - button "Refresh" [ref=e1136] [cursor=pointer]
+                              - text: •
+                              - button "Expand All. Show details for activities in the timeline." [ref=e1137] [cursor=pointer]: Expand All
+                              - text: •
+                              - button "View All" [ref=e1138] [cursor=pointer]
+                            - generic [ref=e1140]:
+                              - heading "Upcoming & Overdue" [level=3] [ref=e1141]:
+                                - button "Upcoming & Overdue" [expanded] [ref=e1142] [cursor=pointer]:
+                                  - img [ref=e1144]
+                                  - text: Upcoming & Overdue
+                              - generic [ref=e1147]:
+                                - generic:
+                                  - list
+                                - generic [ref=e1150]:
+                                  - text: No activities to show.
+                                  - text: Get started by sending an email, scheduling a task, and more.
+                            - status [ref=e1151]:
+                              - generic [ref=e1152]: No past activity. Past meetings and tasks marked as done show up here.
+                            - link "Skip to the top of the activity timeline" [ref=e1153] [cursor=pointer]:
+                              - /url: javascript:void(0);
+              - generic [ref=e1156]:
+                - article [ref=e1161]:
+                  - generic [ref=e1163]:
+                    - img [ref=e1168]
+                    - heading "SLA Tracker" [level=2] [ref=e1172]:
+                      - generic [ref=e1173]: SLA Tracker
+                  - generic [ref=e1176]:
+                    - img [ref=e1180]
+                    - paragraph [ref=e1183]: No active SLA found.
+                    - paragraph [ref=e1184]: Assign a Group and Priority to start SLA tracking.
+                    - button "Start SLA Tracking" [ref=e1187] [cursor=pointer]
+                - article [ref=e1192]:
+                  - heading "SLA Milestones" [level=2] [ref=e1196]:
+                    - generic [ref=e1197]: SLA Milestones
+                - article [ref=e1202]:
+                  - generic [ref=e1204]:
+                    - img [ref=e1209]
+                    - heading "Milestones" [level=2] [ref=e1213]:
+                      - generic [ref=e1214]: Milestones
+                  - generic [ref=e1216]:
+                    - generic [ref=e1218]: No milestones to show.
+                    - button "Show More" [ref=e1222] [cursor=pointer]
+                - generic [ref=e1226]:
+                  - article "Ticket Milestones" [ref=e1232]:
+                    - generic [ref=e1237]:
+                      - generic [ref=e1239]:
+                        - img [ref=e1243]
+                        - heading "Ticket Milestones (0)" [level=2] [ref=e1245]:
+                          - link "Ticket Milestones (0)" [ref=e1246] [cursor=pointer]:
+                            - /url: /lightning/r/Case/500Bg00000PLaF7IAL/related/CaseMilestones/view
+                            - generic "Ticket Milestones" [ref=e1247]
+                            - generic "(0)" [ref=e1248]
+                      - button "Show actions for Ticket Milestones" [ref=e1252] [cursor=pointer]:
+                        - generic [ref=e1254]:
+                          - img [ref=e1256]
+                          - generic [ref=e1259]: Show actions for Ticket Milestones
+                  - article "Notes" [ref=e1267]:
+                    - generic [ref=e1268]:
+                      - heading "Notes (2)" [level=2] [ref=e1274]:
+                        - link "Notes (2)" [ref=e1275] [cursor=pointer]:
+                          - /url: /lightning/r/Case/500Bg00000PLaF7IAL/related/AttachedContentNotes/view
+                          - generic "Notes" [ref=e1276]
+                          - generic "(2)" [ref=e1277]
+                      - button "Show actions for Notes" [ref=e1281] [cursor=pointer]:
+                        - generic [ref=e1283]:
+                          - img [ref=e1285]
+                          - generic [ref=e1288]: Show actions for Notes
+                    - list [ref=e1294]:
+                      - listitem [ref=e1295]:
+                        - link "kmkrm 20/04/2026, 12:15 pm by Srinikhi PA v v" [ref=e1296] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                          - generic [ref=e1297]:
+                            - heading "kmkrm" [level=2] [ref=e1299]
+                            - list [ref=e1300]:
+                              - listitem [ref=e1301]:
+                                - text: 20/04/2026, 12:15 pm by
+                                - link "Srinikhi PA" [ref=e1302]:
+                                  - /url: /lightning/r/005Bg000008bJC0IAM/view
+                              - listitem [ref=e1303]: v v
+                      - listitem [ref=e1304]:
+                        - link "pmvm 20/04/2026, 12:13 pm by Srinikhi PA vkmfdlmvfdmv" [ref=e1305] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                          - generic [ref=e1306]:
+                            - heading "pmvm" [level=2] [ref=e1308]
+                            - list [ref=e1309]:
+                              - listitem [ref=e1310]:
+                                - text: 20/04/2026, 12:13 pm by
+                                - link "Srinikhi PA" [ref=e1311]:
+                                  - /url: /lightning/r/005Bg000008bJC0IAM/view
+                              - listitem [ref=e1312]: vkmfdlmvfdmv
+                    - link "View All Notes" [ref=e1313] [cursor=pointer]:
+                      - /url: /lightning/r/Case/500Bg00000PLaF7IAL/related/AttachedContentNotes/view
+                      - generic [ref=e1315]:
+                        - text: View All
+                        - generic [ref=e1316]: Notes
+                  - article [ref=e1322]:
+                    - generic [ref=e1323]:
+                      - img [ref=e1325]
+                      - heading "Ticket Comments" [level=2] [ref=e1326]
+                  - article [ref=e1333]:
+                    - generic [ref=e1334]:
+                      - img [ref=e1336]
+                      - heading "Ticket History" [level=2] [ref=e1337]
+                  - article [ref=e1344]:
+                    - generic [ref=e1345]:
+                      - img [ref=e1347]
+                      - heading "Attachments" [level=2] [ref=e1348]
+                  - article [ref=e1355]:
+                    - generic [ref=e1356]:
+                      - img [ref=e1358]
+                      - heading "Related Tickets" [level=2] [ref=e1359]
+    - generic:
+      - contentinfo "Utility Bar":
+        - list [ref=e1364]:
+          - listitem [ref=e1365]:
+            - button "Omni-Channel" [ref=e1368] [cursor=pointer]:
+              - img [ref=e1372]
+              - generic [ref=e1376]: Omni-Channel
+          - listitem [ref=e1377]:
+            - button "To Do List" [ref=e1380] [cursor=pointer]:
+              - img [ref=e1384]
+              - generic [ref=e1387]: To Do List
+  - generic:
+    - status
+```

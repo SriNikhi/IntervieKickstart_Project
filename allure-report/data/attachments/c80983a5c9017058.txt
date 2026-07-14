@@ -1,0 +1,10 @@
+Validated: Lead Events | Text: Lead Events
+Validated: Deal | Text: Deal
+Validated: Ticket | Text: Ticket
+Validated: Legacy Contact Events | Text: Legacy Contact Events Webinars
+Retrying locator for Legacy Contact Lead Ads due to detachment...
+Validated on retry: Legacy Contact Lead Ads Analytics
+Validated: Legacy Contact Marketing | Text: Legacy Contact Marketing Activitys
+Retrying locator for Legacy Contact Sales due to detachment...
+Validated on retry: Legacy Contact Sales Qualifications
+Retrying locator for Legacy Contact Curriculum Schedulings due to detachment...

@@ -1,0 +1,22 @@
+--None--
+New
+New-Call me later
+Discovery call done
+Interested-Enroll Later
+Interested-Ready to enroll
+Not interested-Pricing
+Not interested-Unsuitable profile
+Not interested-No plan
+Prospecting Interested (NI team only)
+Junk
+Enrolled
+Old Inactive (DO NOT USE)
+Not Interested-No Response
+New-Non contact
+Follow Up
+New-Step 2 Funnel Exit
+New-Masterclass-Recording
+New-New
+Interested - Follow-up
+PSA Qualified
+VC done

@@ -1,0 +1,599 @@
+# Page snapshot
+
+```yaml
+- generic [active]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "Skip to Navigation" [ref=e4] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "Skip to Main Content" [ref=e5] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - generic [ref=e8]:
+        - img [ref=e12]
+        - generic [ref=e15]: Salesforce enforces new security requirements in June 2026.
+        - link "See What's Changing" [ref=e16] [cursor=pointer]:
+          - /url: https://help.salesforce.com/s/articleView?id=005317465&type=1
+        - link "Close" [ref=e17] [cursor=pointer]:
+          - /url: javascript:void(0);
+          - generic [ref=e19]:
+            - img [ref=e21]
+            - generic [ref=e24]: Close
+      - generic [ref=e28]:
+        - generic [ref=e32]:
+          - button "Toggle Panel" [ref=e36] [cursor=pointer]:
+            - img [ref=e40]
+            - generic [ref=e43]: Menu
+          - generic [ref=e48]:
+            - img [ref=e52]
+            - generic [ref=e56]: Sandbox (QASandbox)
+        - button "Show menu" [ref=e65] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: Show menu
+      - generic [ref=e71]:
+        - button "Search" [ref=e77]:
+          - img [ref=e79]
+          - text: Search...
+        - navigation "Global Header" [ref=e82]:
+          - list [ref=e84]:
+            - listitem [ref=e85]:
+              - group [ref=e86]:
+                - button "This item doesn't support favorites" [ref=e88] [cursor=pointer]:
+                  - generic [ref=e89]:
+                    - img [ref=e93]
+                    - tooltip "This item doesn't support favorites"
+                - button "Favorites list" [ref=e97] [cursor=pointer]:
+                  - generic [ref=e98]:
+                    - img [ref=e102]
+                    - tooltip "Favorites list"
+            - listitem [ref=e105]:
+              - button "Global Actions" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]:
+                  - img [ref=e116]
+                  - tooltip "Global Actions"
+            - listitem [ref=e119]:
+              - button "Guidance Center" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - img [ref=e126]
+                  - tooltip "Guidance Center"
+            - listitem [ref=e129]:
+              - button "Salesforce Help" [ref=e132] [cursor=pointer]:
+                - generic [ref=e133]:
+                  - img [ref=e137]
+                  - tooltip "Salesforce Help"
+            - listitem [ref=e140]:
+              - button "Setup" [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - img [ref=e151]
+                  - tooltip "Setup"
+            - listitem [ref=e154]:
+              - button "Notifications" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]:
+                  - img [ref=e163]
+                  - tooltip "Notifications"
+            - listitem [ref=e167]:
+              - button "View profile" [ref=e170] [cursor=pointer]:
+                - generic [ref=e171]:
+                  - tooltip "View profile"
+    - generic [ref=e175]:
+      - generic [ref=e178]:
+        - generic [ref=e180]:
+          - navigation "App" [ref=e181]:
+            - button "App Launcher" [ref=e183] [cursor=pointer]:
+              - generic [ref=e194]: App Launcher
+          - heading "Sales" [level=1] [ref=e195]:
+            - generic "Sales" [ref=e196]
+        - navigation "Global" [ref=e199]:
+          - list [ref=e200]:
+            - listitem [ref=e201] [cursor=pointer]:
+              - link "Leads" [ref=e202]:
+                - /url: /lightning/o/Lead/home
+                - generic [ref=e203]: Leads
+              - button "Leads List" [ref=e207]:
+                - img [ref=e211]
+                - generic [ref=e214]: Leads List
+            - listitem [ref=e215]:
+              - link "Deals" [ref=e216] [cursor=pointer]:
+                - /url: /lightning/o/Opportunity/home
+                - generic [ref=e217]: Deals
+              - button "Deals List" [ref=e221] [cursor=pointer]:
+                - img [ref=e225]
+                - generic [ref=e228]: Deals List
+            - listitem [ref=e229]:
+              - link "Tickets" [ref=e230] [cursor=pointer]:
+                - /url: /lightning/o/Case/home
+                - generic [ref=e231]: Tickets
+              - button "Tickets List" [ref=e235] [cursor=pointer]:
+                - img [ref=e239]
+                - generic [ref=e242]: Tickets List
+            - listitem [ref=e243]:
+              - link "Calendar" [ref=e244] [cursor=pointer]:
+                - /url: /lightning/o/Event/home
+                - generic [ref=e245]: Calendar
+              - button "Calendar List" [ref=e249] [cursor=pointer]:
+                - img [ref=e253]
+                - generic [ref=e256]: Calendar List
+            - listitem [ref=e257]:
+              - link "Reports" [ref=e258] [cursor=pointer]:
+                - /url: /lightning/o/Report/home
+                - generic [ref=e259]: Reports
+              - button "Reports List" [ref=e263] [cursor=pointer]:
+                - img [ref=e267]
+                - generic [ref=e270]: Reports List
+            - listitem [ref=e271]:
+              - button "Edit nav items" [ref=e273] [cursor=pointer]:
+                - img [ref=e275]
+                - generic [ref=e278]: Edit nav items
+      - main [ref=e280]:
+        - generic [ref=e288]:
+          - generic [ref=e290]:
+            - generic [ref=e292]:
+              - generic "Lead" [ref=e294]:
+                - generic [ref=e296]:
+                  - img [ref=e298]
+                  - generic [ref=e302]: Lead
+              - generic [ref=e303]:
+                - heading "Leads" [level=1] [ref=e304]
+                - generic [ref=e309] [cursor=pointer]:
+                  - heading "Leads My Leads" [level=1] [ref=e310]:
+                    - generic [ref=e311]: Leads
+                    - generic [ref=e312]: My Leads
+                  - 'button "Select a List View: Leads" [ref=e315]':
+                    - img [ref=e317]
+                    - generic [ref=e320]: "Select a List View: Leads"
+            - group [ref=e324]:
+              - generic "Lead View Settings" [ref=e326]:
+                - button "Lead View Settings" [ref=e327] [cursor=pointer]:
+                  - img [ref=e329]
+                  - img [ref=e333]
+                  - generic [ref=e336]: Lead View Settings
+              - button "Refresh" [ref=e337] [cursor=pointer]:
+                - img [ref=e339]
+                - generic [ref=e342]: Refresh
+              - generic "Edit List" [ref=e345]:
+                - button "Help" [ref=e348] [cursor=pointer]:
+                  - img [ref=e350]
+                  - generic [ref=e353]: Help
+              - group [ref=e355]:
+                - button "List View" [ref=e359] [cursor=pointer]
+          - generic [ref=e361]:
+            - generic [ref=e365]:
+              - generic [ref=e366]:
+                - generic [ref=e367]:
+                  - generic [ref=e369]: Created
+                  - 'button "Time Period Filter: This Quarter" [ref=e374] [cursor=pointer]':
+                    - text: This Quarter
+                    - img [ref=e376]
+                - generic [ref=e379]:
+                  - generic [ref=e381]: Owner
+                  - 'button "Lead owner filter: Me" [ref=e386] [cursor=pointer]':
+                    - text: Me
+                    - img [ref=e388]
+              - group [ref=e393]:
+                - generic [ref=e395]:
+                  - generic [ref=e396]:
+                    - button "Important Leads" [ref=e399] [cursor=pointer]:
+                      - img [ref=e401]
+                      - generic [ref=e404]: Important Leads
+                    - generic [ref=e405]: Apply Important Leads Filter
+                  - tooltip "Shows the leads you mark as important. If you filter your view, the same filters apply." [ref=e406]
+                - button "Show filters" [ref=e410] [cursor=pointer]:
+                  - img [ref=e412]
+                  - generic [ref=e415]: Show filters
+            - group "Key Performance Indicators" [ref=e418]:
+              - button "Total Leads 44" [pressed] [ref=e420] [cursor=pointer]:
+                - generic [ref=e421]:
+                  - paragraph [ref=e423]: Total Leads
+                  - paragraph [ref=e424]: "44"
+              - generic [ref=e425]:
+                - button "No Activity 43" [ref=e426] [cursor=pointer]:
+                  - generic [ref=e427]:
+                    - paragraph [ref=e429]: No Activity
+                    - paragraph [ref=e431]: "43"
+                - button "Help" [ref=e435] [cursor=pointer]:
+                  - img [ref=e437]
+                  - generic [ref=e440]: Help
+              - generic [ref=e441]:
+                - button "Idle 1" [ref=e442] [cursor=pointer]:
+                  - generic [ref=e443]:
+                    - paragraph [ref=e445]: Idle
+                    - paragraph [ref=e447]: "1"
+                - button "Help" [ref=e451] [cursor=pointer]:
+                  - img [ref=e453]
+                  - generic [ref=e456]: Help
+              - generic [ref=e457]:
+                - button "No Upcoming -" [ref=e458] [cursor=pointer]:
+                  - generic [ref=e459]:
+                    - paragraph [ref=e461]: No Upcoming
+                    - paragraph [ref=e463]: "-"
+                - button "Help" [ref=e467] [cursor=pointer]:
+                  - img [ref=e469]
+                  - generic [ref=e472]: Help
+              - button "Overdue -" [ref=e474] [cursor=pointer]:
+                - generic [ref=e475]:
+                  - paragraph [ref=e477]: Overdue
+                  - paragraph [ref=e478]: "-"
+              - button "Due Today -" [ref=e480] [cursor=pointer]:
+                - generic [ref=e481]:
+                  - paragraph [ref=e483]: Due Today
+                  - paragraph [ref=e484]: "-"
+              - generic [ref=e485]:
+                - button "Upcoming -" [ref=e486] [cursor=pointer]:
+                  - generic [ref=e487]:
+                    - paragraph [ref=e489]: Upcoming
+                    - paragraph [ref=e491]: "-"
+                - button "Help" [ref=e495] [cursor=pointer]:
+                  - img [ref=e497]
+                  - generic [ref=e500]: Help
+            - generic [ref=e502]:
+              - generic [ref=e504]:
+                - status [ref=e508]: 25 items • Filtered by Created Date, Me, Total Leads
+                - group [ref=e511]:
+                  - button "Send Email" [ref=e515] [cursor=pointer]
+              - generic [ref=e517]:
+                - generic [ref=e526]:
+                  - generic [ref=e527]: Navigation Mode
+                  - grid [ref=e531]:
+                    - rowgroup:
+                      - row "Row Number Choose a Row Select 25 items Name Important Title Company Lead Status Lead Source Last Activity Actions Action":
+                        - columnheader "Row Number":
+                          - generic [ref=e534]:
+                            - generic "Row Number"
+                        - gridcell "Choose a Row Select 25 items":
+                          - generic [ref=e535]:
+                            - generic [ref=e536]: Choose a Row
+                            - generic [ref=e538]:
+                              - checkbox "Select 25 items" [ref=e539]
+                              - generic [ref=e542]: Select 25 items
+                        - columnheader "Name":
+                          - generic [ref=e544]:
+                            - 'button "Sort by: Name" [ref=e545] [cursor=pointer]':
+                              - generic [ref=e546]: "Sort by:"
+                              - generic "Name" [ref=e547]
+                            - generic [ref=e548]: "Sorted: None"
+                            - button "Show Name column actions" [ref=e550] [cursor=pointer]:
+                              - img [ref=e552]
+                              - generic [ref=e555]: Show Name column actions
+                            - slider "Name column width" [ref=e556]: "294"
+                        - columnheader "Important":
+                          - generic "Important" [ref=e563]:
+                            - generic [ref=e564]:
+                              - img [ref=e566]
+                              - generic [ref=e569]: Important
+                        - columnheader "Title":
+                          - generic [ref=e571]:
+                            - 'button "Sort by: Title" [ref=e572] [cursor=pointer]':
+                              - generic [ref=e573]: "Sort by:"
+                              - generic "Title" [ref=e574]
+                            - generic [ref=e575]: "Sorted: None"
+                            - button "Show Title column actions" [ref=e577] [cursor=pointer]:
+                              - img [ref=e579]
+                              - generic [ref=e582]: Show Title column actions
+                            - slider "Title column width" [ref=e583]: "140"
+                        - columnheader "Company":
+                          - generic [ref=e587]:
+                            - 'button "Sort by: Company" [ref=e588] [cursor=pointer]':
+                              - generic [ref=e589]: "Sort by:"
+                              - generic "Company" [ref=e590]
+                            - generic [ref=e591]: "Sorted: None"
+                            - button "Show Company column actions" [ref=e593] [cursor=pointer]:
+                              - img [ref=e595]
+                              - generic [ref=e598]: Show Company column actions
+                            - slider "Company column width" [ref=e599]: "140"
+                        - columnheader "Lead Status":
+                          - generic [ref=e603]:
+                            - 'button "Sort by: Lead Status" [ref=e604] [cursor=pointer]':
+                              - generic [ref=e605]: "Sort by:"
+                              - generic "Lead Status" [ref=e606]
+                            - generic [ref=e607]: "Sorted: None"
+                            - button "Show Lead Status column actions" [ref=e609] [cursor=pointer]:
+                              - img [ref=e611]
+                              - generic [ref=e614]: Show Lead Status column actions
+                            - slider "Lead Status column width" [ref=e615]: "140"
+                        - columnheader "Lead Source":
+                          - generic [ref=e619]:
+                            - 'button "Sort by: Lead Source" [ref=e620] [cursor=pointer]':
+                              - generic [ref=e621]: "Sort by:"
+                              - generic "Lead Source" [ref=e622]
+                            - generic [ref=e623]: "Sorted: None"
+                            - button "Show Lead Source column actions" [ref=e625] [cursor=pointer]:
+                              - img [ref=e627]
+                              - generic [ref=e630]: Show Lead Source column actions
+                            - slider "Lead Source column width" [ref=e631]: "140"
+                        - columnheader "Last Activity":
+                          - generic [ref=e635]:
+                            - 'button "Sort by: Last Activity" [ref=e636] [cursor=pointer]':
+                              - generic [ref=e637]: "Sort by:"
+                              - generic "Last Activity" [ref=e638]
+                            - generic [ref=e639]: "Sorted: None"
+                            - button "Show Last Activity column actions" [ref=e641] [cursor=pointer]:
+                              - img [ref=e643]
+                              - generic [ref=e646]: Show Last Activity column actions
+                            - slider "Last Activity column width" [ref=e647]: "140"
+                        - columnheader "Actions":
+                          - generic "Actions" [ref=e653]
+                        - columnheader "Action":
+                          - generic [ref=e656]:
+                            - generic "Action"
+                    - rowgroup [ref=e657]:
+                      - 'row "Select Item 1 Choose a Row sjsjkdbbc ***** View Activity: sjsjkdbbc ***** Mark Important: sjsjkdbbc ***** Enrolled" [ref=e658]':
+                        - gridcell [ref=e659]
+                        - gridcell "Select Item 1 Choose a Row" [ref=e664]:
+                          - generic [ref=e666]:
+                            - checkbox "Select Item 1 Choose a Row" [ref=e667]
+                            - generic [ref=e670]: Select Item 1
+                        - 'rowheader "sjsjkdbbc ***** View Activity: sjsjkdbbc *****" [ref=e671]':
+                          - generic [ref=e677]:
+                            - link "sjsjkdbbc *****" [ref=e680] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000JZtZmMAL/view
+                              - generic [ref=e681]: sjsjkdbbc *****
+                            - 'button "View Activity: sjsjkdbbc *****" [ref=e683] [cursor=pointer]':
+                              - img [ref=e685]
+                              - generic [ref=e688]: "View Activity: sjsjkdbbc *****"
+                        - 'gridcell "Mark Important: sjsjkdbbc *****" [ref=e689]':
+                          - 'button "Mark Important: sjsjkdbbc *****" [ref=e698] [cursor=pointer]':
+                            - img [ref=e700]
+                            - generic [ref=e703]: "Mark Important: sjsjkdbbc *****"
+                        - gridcell [ref=e704]
+                        - gridcell [ref=e705]
+                        - gridcell "Enrolled" [ref=e706]:
+                          - generic [ref=e711]: Enrolled
+                        - gridcell [ref=e712]
+                        - gridcell [ref=e713]
+                        - gridcell [ref=e714]:
+                          - group [ref=e721]:
+                            - generic [ref=e723]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e725] [cursor=pointer]:
+                                - img [ref=e727]
+                                - generic [ref=e730]: Call
+                        - gridcell [ref=e731]
+                      - 'row "Select Item 2 Choose a Row renfef ******* View Activity: renfef ******* Mark Important: renfef ******* New" [ref=e732]':
+                        - gridcell [ref=e733]
+                        - gridcell "Select Item 2 Choose a Row" [ref=e738]:
+                          - generic [ref=e740]:
+                            - checkbox "Select Item 2 Choose a Row" [ref=e741]
+                            - generic [ref=e744]: Select Item 2
+                        - 'rowheader "renfef ******* View Activity: renfef *******" [ref=e745]':
+                          - generic [ref=e751]:
+                            - link "renfef *******" [ref=e754] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000JZzP6MAL/view
+                              - generic [ref=e755]: renfef *******
+                            - 'button "View Activity: renfef *******" [ref=e757] [cursor=pointer]':
+                              - img [ref=e759]
+                              - generic [ref=e762]: "View Activity: renfef *******"
+                        - 'gridcell "Mark Important: renfef *******" [ref=e763]':
+                          - 'button "Mark Important: renfef *******" [ref=e772] [cursor=pointer]':
+                            - img [ref=e774]
+                            - generic [ref=e777]: "Mark Important: renfef *******"
+                        - gridcell [ref=e778]
+                        - gridcell [ref=e779]
+                        - gridcell "New" [ref=e780]:
+                          - generic [ref=e785]: New
+                        - gridcell [ref=e786]
+                        - gridcell [ref=e787]
+                        - gridcell [ref=e788]:
+                          - group [ref=e795]:
+                            - generic [ref=e797]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e799] [cursor=pointer]:
+                                - img [ref=e801]
+                                - generic [ref=e804]: Call
+                        - gridcell [ref=e805]
+                      - 'row "Select Item 3 Choose a Row sjdhshjdb *********** View Activity: sjdhshjdb *********** Mark Important: sjdhshjdb *********** Enrolled" [ref=e806]':
+                        - gridcell [ref=e807]
+                        - gridcell "Select Item 3 Choose a Row" [ref=e812]:
+                          - generic [ref=e814]:
+                            - checkbox "Select Item 3 Choose a Row" [ref=e815]
+                            - generic [ref=e818]: Select Item 3
+                        - 'rowheader "sjdhshjdb *********** View Activity: sjdhshjdb ***********" [ref=e819]':
+                          - generic [ref=e825]:
+                            - link "sjdhshjdb ***********" [ref=e828] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000JZzk2MAD/view
+                              - generic [ref=e829]: sjdhshjdb ***********
+                            - 'button "View Activity: sjdhshjdb ***********" [ref=e831] [cursor=pointer]':
+                              - img [ref=e833]
+                              - generic [ref=e836]: "View Activity: sjdhshjdb ***********"
+                        - 'gridcell "Mark Important: sjdhshjdb ***********" [ref=e837]':
+                          - 'button "Mark Important: sjdhshjdb ***********" [ref=e846] [cursor=pointer]':
+                            - img [ref=e848]
+                            - generic [ref=e851]: "Mark Important: sjdhshjdb ***********"
+                        - gridcell [ref=e852]
+                        - gridcell [ref=e853]
+                        - gridcell "Enrolled" [ref=e854]:
+                          - generic [ref=e859]: Enrolled
+                        - gridcell [ref=e860]
+                        - gridcell [ref=e861]
+                        - gridcell [ref=e862]:
+                          - group [ref=e869]:
+                            - generic [ref=e871]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e873] [cursor=pointer]:
+                                - img [ref=e875]
+                                - generic [ref=e878]: Call
+                        - gridcell [ref=e879]
+                      - 'row "Select Item 4 Choose a Row time ****** View Activity: time ****** Mark Important: time ****** New" [ref=e880]':
+                        - gridcell [ref=e881]
+                        - gridcell "Select Item 4 Choose a Row" [ref=e886]:
+                          - generic [ref=e888]:
+                            - checkbox "Select Item 4 Choose a Row" [ref=e889]
+                            - generic [ref=e892]: Select Item 4
+                        - 'rowheader "time ****** View Activity: time ******" [ref=e893]':
+                          - generic [ref=e899]:
+                            - link "time ******" [ref=e902] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000Ja0WPMAZ/view
+                              - generic [ref=e903]: time ******
+                            - 'button "View Activity: time ******" [ref=e905] [cursor=pointer]':
+                              - img [ref=e907]
+                              - generic [ref=e910]: "View Activity: time ******"
+                        - 'gridcell "Mark Important: time ******" [ref=e911]':
+                          - 'button "Mark Important: time ******" [ref=e920] [cursor=pointer]':
+                            - img [ref=e922]
+                            - generic [ref=e925]: "Mark Important: time ******"
+                        - gridcell [ref=e926]
+                        - gridcell [ref=e927]
+                        - gridcell "New" [ref=e928]:
+                          - generic [ref=e933]: New
+                        - gridcell [ref=e934]
+                        - gridcell [ref=e935]
+                        - gridcell [ref=e936]:
+                          - group [ref=e943]:
+                            - generic [ref=e945]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e947] [cursor=pointer]:
+                                - img [ref=e949]
+                                - generic [ref=e952]: Call
+                        - gridcell [ref=e953]
+                      - 'row "Select Item 5 Choose a Row dkdssfds ************ View Activity: dkdssfds ************ Mark Important: dkdssfds ************ Enrolled" [ref=e954]':
+                        - gridcell [ref=e955]
+                        - gridcell "Select Item 5 Choose a Row" [ref=e960]:
+                          - generic [ref=e962]:
+                            - checkbox "Select Item 5 Choose a Row" [ref=e963]
+                            - generic [ref=e966]: Select Item 5
+                        - 'rowheader "dkdssfds ************ View Activity: dkdssfds ************" [ref=e967]':
+                          - generic [ref=e973]:
+                            - link "dkdssfds ************" [ref=e976] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000Ja1STMAZ/view
+                              - generic [ref=e977]: dkdssfds ************
+                            - 'button "View Activity: dkdssfds ************" [ref=e979] [cursor=pointer]':
+                              - img [ref=e981]
+                              - generic [ref=e984]: "View Activity: dkdssfds ************"
+                        - 'gridcell "Mark Important: dkdssfds ************" [ref=e985]':
+                          - 'button "Mark Important: dkdssfds ************" [ref=e994] [cursor=pointer]':
+                            - img [ref=e996]
+                            - generic [ref=e999]: "Mark Important: dkdssfds ************"
+                        - gridcell [ref=e1000]
+                        - gridcell [ref=e1001]
+                        - gridcell "Enrolled" [ref=e1002]:
+                          - generic [ref=e1007]: Enrolled
+                        - gridcell [ref=e1008]
+                        - gridcell [ref=e1009]
+                        - gridcell [ref=e1010]:
+                          - group [ref=e1017]:
+                            - generic [ref=e1019]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e1021] [cursor=pointer]:
+                                - img [ref=e1023]
+                                - generic [ref=e1026]: Call
+                        - gridcell [ref=e1027]
+                      - 'row "Select Item 6 Choose a Row klrmfoe ******* View Activity: klrmfoe ******* Mark Important: klrmfoe ******* Enrolled" [ref=e1028]':
+                        - gridcell [ref=e1029]
+                        - gridcell "Select Item 6 Choose a Row" [ref=e1034]:
+                          - generic [ref=e1036]:
+                            - checkbox "Select Item 6 Choose a Row" [ref=e1037]
+                            - generic [ref=e1040]: Select Item 6
+                        - 'rowheader "klrmfoe ******* View Activity: klrmfoe *******" [ref=e1041]':
+                          - generic [ref=e1047]:
+                            - link "klrmfoe *******" [ref=e1050] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000Jdm58MAB/view
+                              - generic [ref=e1051]: klrmfoe *******
+                            - 'button "View Activity: klrmfoe *******" [ref=e1053] [cursor=pointer]':
+                              - img [ref=e1055]
+                              - generic [ref=e1058]: "View Activity: klrmfoe *******"
+                        - 'gridcell "Mark Important: klrmfoe *******" [ref=e1059]':
+                          - 'button "Mark Important: klrmfoe *******" [ref=e1068] [cursor=pointer]':
+                            - img [ref=e1070]
+                            - generic [ref=e1073]: "Mark Important: klrmfoe *******"
+                        - gridcell [ref=e1074]
+                        - gridcell [ref=e1075]
+                        - gridcell "Enrolled" [ref=e1076]:
+                          - generic [ref=e1081]: Enrolled
+                        - gridcell [ref=e1082]
+                        - gridcell [ref=e1083]
+                        - gridcell [ref=e1084]:
+                          - group [ref=e1091]:
+                            - generic [ref=e1093]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e1095] [cursor=pointer]:
+                                - img [ref=e1097]
+                                - generic [ref=e1100]: Call
+                        - gridcell [ref=e1101]
+                      - 'row "Select Item 7 Choose a Row kemrkea ******* View Activity: kemrkea ******* Mark Important: kemrkea ******* Enrolled" [ref=e1102]':
+                        - gridcell [ref=e1103]
+                        - gridcell "Select Item 7 Choose a Row" [ref=e1108]:
+                          - generic [ref=e1110]:
+                            - checkbox "Select Item 7 Choose a Row" [ref=e1111]
+                            - generic [ref=e1114]: Select Item 7
+                        - 'rowheader "kemrkea ******* View Activity: kemrkea *******" [ref=e1115]':
+                          - generic [ref=e1121]:
+                            - link "kemrkea *******" [ref=e1124] [cursor=pointer]:
+                              - /url: /lightning/r/Lead/00QBg00000Jdo6sMAB/view
+                              - generic [ref=e1125]: kemrkea *******
+                            - 'button "View Activity: kemrkea *******" [ref=e1127] [cursor=pointer]':
+                              - img [ref=e1129]
+                              - generic [ref=e1132]: "View Activity: kemrkea *******"
+                        - 'gridcell "Mark Important: kemrkea *******" [ref=e1133]':
+                          - 'button "Mark Important: kemrkea *******" [ref=e1142] [cursor=pointer]':
+                            - img [ref=e1144]
+                            - generic [ref=e1147]: "Mark Important: kemrkea *******"
+                        - gridcell [ref=e1148]
+                        - gridcell [ref=e1149]
+                        - gridcell "Enrolled" [ref=e1150]:
+                          - generic [ref=e1155]: Enrolled
+                        - gridcell [ref=e1156]
+                        - gridcell [ref=e1157]
+                        - gridcell [ref=e1158]:
+                          - group [ref=e1165]:
+                            - generic [ref=e1167]:
+                              - generic:
+                                - button "Email" [disabled]:
+                                  - generic:
+                                    - img
+                                  - generic: Email
+                              - button "Call" [ref=e1169] [cursor=pointer]:
+                                - img [ref=e1171]
+                                - generic [ref=e1174]: Call
+                        - gridcell [ref=e1175]
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+                - generic:
+                  - dialog
+    - generic:
+      - contentinfo "Utility Bar":
+        - list [ref=e1178]:
+          - listitem [ref=e1179]:
+            - button "Omni-Channel" [ref=e1182] [cursor=pointer]:
+              - img [ref=e1186]
+              - generic [ref=e1190]: Omni-Channel
+          - listitem [ref=e1191]:
+            - button "To Do List" [ref=e1194] [cursor=pointer]:
+              - img [ref=e1198]
+              - generic [ref=e1201]: To Do List
+  - generic:
+    - status
+```
